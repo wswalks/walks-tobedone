@@ -1,0 +1,83 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1858782,
+          55.5181103
+        ]
+      },
+      "properties": {
+        "name": "Sorn to Welllwood",
+        "description": "River Ayr walk from Sorn to Wellwood",
+        "walkNumber": 1,
+        "year": "2027",
+        "walkPage": "",
+        "outdooractive": "",
+        "distance": "8.59",
+        "time": "3.75",
+        "ascent": "583",
+        "descent": "337",
+        "date": "1/2/2027",
+        "rating": "100",
+        "difficulty": "Moderate",
+        "photo": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7595427,
+          55.4066608
+        ]
+      },
+      "properties": {
+        "name": "Maidens to Dunure",
+        "description": "Walk from Maidens to Dunure",
+        "walkNumber": 2,
+        "year": "2027",
+        "walkPage": "",
+        "outdooractive": "",
+        "distance": "7.43",
+        "time": "3.35",
+        "ascent": "721",
+        "descent": "702",
+        "date": "2/2/2027",
+        "rating": "104",
+        "difficulty": "Moderately Strenuous",
+        "photo": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2038664,
+          55.6141521
+        ]
+      },
+      "properties": {
+        "name": "Drumclog",
+        "description": "Walk from Loudoun Hill car park to Drumclog, returning to Loudoun Hill",
+        "walkNumber": 3,
+        "year": "2027",
+        "walkPage": "",
+        "outdooractive": "",
+        "distance": "7.26",
+        "time": "3.01",
+        "ascent": "374",
+        "descent": "364",
+        "date": "3/2/2027",
+        "rating": "74",
+        "difficulty": "Moderate",
+        "photo": ""
+      }
+    }
+  ]
+}
