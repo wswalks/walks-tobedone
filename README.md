@@ -1,6 +1,6 @@
 # West of Scotland Walks – map prototype
 
-This is the first prototype built from the supplied uMap backup and Walk 1 GPX file.
+This is the first prototype built from the supplied uMap backup and Walk 1 GPX file. to be done
 
 ## Included
 - 193 walk markers from the yearly layers in the uMap backup (2020: 8, 2021: 30, 2022: 36, 2023: 27, 2024: 27, 2025: 31, 2026: 34).
