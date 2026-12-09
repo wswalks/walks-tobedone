@@ -78,6 +78,32 @@
         "difficulty": "Moderate",
         "photo": ""
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.462879,
+          55.605013
+        ]
+      },
+      "properties": {
+        "name": "River Ayr from Kilmarnock",
+        "description": "Walk along River Irvine through Crookedholm and Hurlford",
+        "walkNumber": 4,
+        "year": "2020",
+        "walkPage": "Walk 4.",
+        "outdooractive": "",
+        "distance": "9.7",
+        "time": "3.88",
+        "ascent": "230",
+        "descent": "276",
+        "date": "",
+        "rating": "67",
+        "difficulty": "Moderate",
+        "photo": ""
+      }
     }
   ]
 }
