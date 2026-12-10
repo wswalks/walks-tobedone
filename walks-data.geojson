@@ -6,14 +6,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.2038664,
+          55.6141521
+        ]
+      },
+      "properties": {
+        "name": "Drumclog",
+        "description": "Walk from Loudoun Hill car park to Drumclog, returning to Loudoun Hill",
+        "walkNumber": 1,
+        "year": "2027",
+        "walkPage": "",
+        "outdooractive": "",
+        "distance": "7.26",
+        "time": "3.01",
+        "ascent": "374",
+        "descent": "364",
+        "date": "1/2/27",
+        "rating": "74",
+        "difficulty": "Moderate",
+        "photo": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.1858782,
           55.5181103
         ]
       },
       "properties": {
-        "name": "Sorn to Welllwood",
+        "name": "Sorn to Wellwood",
         "description": "River Ayr walk from Sorn to Wellwood",
-        "walkNumber": 1,
+        "walkNumber": 2,
         "year": "2027",
         "walkPage": "",
         "outdooractive": "",
@@ -21,7 +47,7 @@
         "time": "3.75",
         "ascent": "583",
         "descent": "337",
-        "date": "1/2/2027",
+        "date": "2/2/27",
         "rating": "100",
         "difficulty": "Moderate",
         "photo": ""
@@ -39,7 +65,7 @@
       "properties": {
         "name": "Maidens to Dunure",
         "description": "Walk from Maidens to Dunure",
-        "walkNumber": 2,
+        "walkNumber": 3,
         "year": "2027",
         "walkPage": "",
         "outdooractive": "",
@@ -47,7 +73,7 @@
         "time": "3.35",
         "ascent": "721",
         "descent": "702",
-        "date": "2/2/2027",
+        "date": "3/2/27",
         "rating": "104",
         "difficulty": "Moderately Strenuous",
         "photo": ""
@@ -58,48 +84,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.2038664,
-          55.6141521
+          -4.462879,
+          55.605013
         ]
       },
       "properties": {
-        "name": "Drumclog",
-        "description": "Walk from Loudoun Hill car park to Drumclog, returning to Loudoun Hill",
-        "walkNumber": 3,
-        "year": "2027",
-        "walkPage": "",
-        "outdooractive": "",
-        "distance": "7.26",
-        "time": "3.01",
-        "ascent": "374",
-        "descent": "364",
-        "date": "3/2/2027",
-        "rating": "74",
-        "difficulty": "Moderate",
-        "photo": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.429987,
-          55.616227
-        ]
-      },
-      "properties": {
-        "name": "River Ayr from Kilmarnock",
+        "name": "River Irvine fro Kilmarnock",
         "description": "Walk along River Irvine through Crookedholm and Hurlford",
         "walkNumber": 4,
         "year": "2027",
-        "walkPage": "Walk 4.",
+        "walkPage": "",
         "outdooractive": "",
         "distance": "9.7",
         "time": "3.88",
         "ascent": "230",
         "descent": "276",
-        "date": "4/2/2027",
+        "date": "4/2/27",
         "rating": "67",
         "difficulty": "Moderate",
         "photo": ""
@@ -115,20 +115,20 @@
         ]
       },
       "properties": {
-        "name": "Walk round Dunlop",
+        "name": "Walk around Dunlop",
         "description": "Walk in Dunlop, Commoncraig Wood and Minnie Gemmells walk",
         "walkNumber": 5,
         "year": "2027",
         "walkPage": "",
         "outdooractive": "",
-        "distance": "5",
-        "time": "2.1",
-        "ascent": "236",
-        "descent": "259",
+        "distance": "7.58",
+        "time": "3.25",
+        "ascent": "547",
+        "descent": "551",
         "date": "5/2/27",
-        "rating": "49",
-        "difficulty": "Easiest",
-        "photo": "<a href=\"https://lh3.googleusercontent.com/pw/AP1GczMfr92fSMKsS-4d_3nL65PvwqLd8Z-7WYbzX4S-XMwyuOaGbEtc9v4ZmyUKrPv5tU1sDg-6_fWCjNNuy3cFEWt-TtB3BbBe_YhVM5BwikcL1ZnvrJ-Y=w2400?source=screenshot.guru\"> <img src=\"https://lh3.googleusercontent.com/pw/AP1GczMfr92fSMKsS-4d_3nL65PvwqLd8Z-7WYbzX4S-XMwyuOaGbEtc9v4ZmyUKrPv5tU1sDg-6_fWCjNNuy3cFEWt-TtB3BbBe_YhVM5BwikcL1ZnvrJ-Y=w600-h315-p-k\" /> </a>"
+        "rating": "91",
+        "difficulty": "Moderate",
+        "photo": ""
       }
     }
   ]
