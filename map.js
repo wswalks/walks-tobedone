@@ -23,7 +23,6 @@ const yearLayers = new Map(); // year -> array of individual markers
 const walkMarkers = new Map();
 const yearCheckboxes = new Map();
 let activeRoute = null;
-let activeWalkMarker = null;
 let routeRequest = 0;
 let allWalksBounds = null;
 
@@ -59,20 +58,6 @@ function popupHtml(p) {
     ${rowHtml}<div class="popup-links">${links}</div>${routeLine}`;
 }
 
-function restoreActiveWalkMarker() {
-  if (!activeWalkMarker) return;
-
-  const { marker, year } = activeWalkMarker;
-  map.removeLayer(marker);
-
-  const checkbox = yearCheckboxes.get(year);
-  if (checkbox && checkbox.checked) {
-    walkCluster.addLayer(marker);
-  }
-
-  activeWalkMarker = null;
-}
-
 function clearRoute() {
   routeRequest++;
   if (activeRoute) {
@@ -80,7 +65,6 @@ function clearRoute() {
     activeRoute = null;
   }
   document.getElementById('walkNumberSearch').value = '';
-  restoreActiveWalkMarker();
   map.closePopup();
   if (allWalksBounds && allWalksBounds.isValid()) {
     map.fitBounds(allWalksBounds, { padding: [28, 28], maxZoom: 11 });
@@ -130,17 +114,6 @@ function showRoute(feature, marker) {
     statusEl.textContent = 'This marker has no walk number to match to a GPX file.';
     return;
   }
-  // Restore the previously selected walk before detaching the new one.
-  restoreActiveWalkMarker();
-
-  // Keep the selected marker outside the cluster while its GPX route is shown.
-  // Otherwise the route's fitBounds() can cause nearby markers to cluster again.
-  const year = String(p.year);
-  walkCluster.removeLayer(marker);
-  marker.addTo(map);
-  marker.openPopup();
-  activeWalkMarker = { marker, year };
-
   const requestId = ++routeRequest;
   if (activeRoute) {
     map.removeLayer(activeRoute);
@@ -160,7 +133,14 @@ function showRoute(feature, marker) {
   route.on('loaded', event => {
     if (requestId !== routeRequest) return;
     activeRoute = event.target.addTo(map);
-    map.fitBounds(event.target.getBounds(), { padding: [24, 24] });
+    map.fitBounds(event.target.getBounds(), {
+      // Reserve space above the route for the walk popup.
+      paddingTopLeft: [24, 210],
+      paddingBottomRight: [24, 24],
+      // Finish positioning before opening the popup, so the map animation
+      // cannot leave the popup partly outside the visible map.
+      animate: false
+    });
     statusEl.textContent = `Showing GPX route: ${p.name}`;
     marker.openPopup();
   });
@@ -254,19 +234,8 @@ fetch('walks-data.geojson')
       checkbox.type = 'checkbox';
       checkbox.checked = true;
       checkbox.addEventListener('change', () => {
-        if (checkbox.checked) {
-          walkCluster.addLayers(yearMarkers);
-          if (activeWalkMarker && activeWalkMarker.year === year) {
-            walkCluster.removeLayer(activeWalkMarker.marker);
-            activeWalkMarker.marker.addTo(map);
-            activeWalkMarker.marker.openPopup();
-          }
-        } else {
-          walkCluster.removeLayers(yearMarkers);
-          if (activeWalkMarker && activeWalkMarker.year === year) {
-            map.removeLayer(activeWalkMarker.marker);
-          }
-        }
+        if (checkbox.checked) walkCluster.addLayers(yearMarkers);
+        else walkCluster.removeLayers(yearMarkers);
       });
       yearCheckboxes.set(year, checkbox);
       label.append(checkbox, document.createTextNode(`${year} (${features.length})`));
