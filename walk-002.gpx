@@ -1,1743 +1,1464 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <gpx version="1.1" creator="outdooractive - http://www.outdooractive.com" xmlns="http://www.topografix.com/GPX/1/1" xmlns:oa="http://www.outdooractive.com/GPX/Extensions/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.outdooractive.com/GPX/Extensions/1 https://www.outdooractive.com/schema/gpx_extensions.xsd">
   <metadata>
-    <name>Maidens to Dunure</name>
+    <name>Sorn to Wellwood</name>
     <author>
       <name>Alex Spence - Community</name>
     </author>
-    <link href="https://www.outdooractive.com/r/358061344"/>
-    <time>2026-12-09T08:58:26.838Z</time>
+    <link href="https://www.outdooractive.com/r/358062526"/>
+    <time>2026-12-09T09:43:28.700Z</time>
     <extensions>
       <oa:oaCategory>hikingTourTrail</oa:oaCategory>
     </extensions>
   </metadata>
   <trk>
-    <name>Maidens to Dunure</name>
-    <desc>Maidens to Dunure</desc>
+    <name>Sorn to Wellwood</name>
+    <desc>Sorn to Wellwood</desc>
     <type>hikingTourTrail</type>
     <trkseg>
-      <trkpt lat="55.334999" lon="-4.816051">
-        <ele>3.9</ele>
-        <name>Maidens, South Ayrshire</name>
+      <trkpt lat="55.510387" lon="-4.285639">
+        <ele>117.9</ele>
+        <name>Woolmill Place, East Ayrshire</name>
         <extensions>
           <oa:Extension>
-            <oa:mapZoom>16.1</oa:mapZoom>
+            <oa:mapZoom>16.5</oa:mapZoom>
           </oa:Extension>
         </extensions>
       </trkpt>
-      <trkpt lat="55.335047" lon="-4.816118">
-        <ele>3.2</ele>
+      <trkpt lat="55.510388" lon="-4.285525">
+        <ele>117.9</ele>
       </trkpt>
-      <trkpt lat="55.335081" lon="-4.816114">
-        <ele>3.3</ele>
+      <trkpt lat="55.510386" lon="-4.285082">
+        <ele>118.2</ele>
       </trkpt>
-      <trkpt lat="55.33537" lon="-4.815601">
-        <ele>3.7</ele>
+      <trkpt lat="55.510385" lon="-4.284949">
+        <ele>118.3</ele>
       </trkpt>
-      <trkpt lat="55.335544" lon="-4.815357">
-        <ele>3.6</ele>
+      <trkpt lat="55.510383" lon="-4.28436">
+        <ele>118.9</ele>
       </trkpt>
-      <trkpt lat="55.33567" lon="-4.815182">
-        <ele>3.2</ele>
+      <trkpt lat="55.510382" lon="-4.283957">
+        <ele>119.3</ele>
       </trkpt>
-      <trkpt lat="55.335856" lon="-4.814931">
-        <ele>3.1</ele>
+      <trkpt lat="55.51038" lon="-4.283555">
+        <ele>120.2</ele>
       </trkpt>
-      <trkpt lat="55.336031" lon="-4.81468">
-        <ele>3.3</ele>
+      <trkpt lat="55.510379" lon="-4.283065">
+        <ele>120.8</ele>
       </trkpt>
-      <trkpt lat="55.336134" lon="-4.814482">
-        <ele>3.2</ele>
+      <trkpt lat="55.510378" lon="-4.282576">
+        <ele>122.9</ele>
       </trkpt>
-      <trkpt lat="55.336175" lon="-4.814402">
-        <ele>3.7</ele>
+      <trkpt lat="55.510378" lon="-4.282453">
+        <ele>123.8</ele>
       </trkpt>
-      <trkpt lat="55.336154" lon="-4.814308">
-        <ele>4.9</ele>
+      <trkpt lat="55.510396" lon="-4.282195">
+        <ele>124.6</ele>
       </trkpt>
-      <trkpt lat="55.336147" lon="-4.814255">
-        <ele>4.8</ele>
+      <trkpt lat="55.51042" lon="-4.282102">
+        <ele>125.0</ele>
       </trkpt>
-      <trkpt lat="55.336147" lon="-4.814197">
-        <ele>4.7</ele>
+      <trkpt lat="55.510453" lon="-4.281971">
+        <ele>125.6</ele>
       </trkpt>
-      <trkpt lat="55.336181" lon="-4.814113">
-        <ele>4.8</ele>
+      <trkpt lat="55.510585" lon="-4.281497">
+        <ele>125.8</ele>
       </trkpt>
-      <trkpt lat="55.336359" lon="-4.813739">
-        <ele>5.4</ele>
+      <trkpt lat="55.510711" lon="-4.281132">
+        <ele>127.2</ele>
       </trkpt>
-      <trkpt lat="55.336512" lon="-4.813398">
-        <ele>5.8</ele>
+      <trkpt lat="55.510709" lon="-4.280657">
+        <ele>131.3</ele>
       </trkpt>
-      <trkpt lat="55.336711" lon="-4.812992">
-        <ele>6.2</ele>
+      <trkpt lat="55.510848" lon="-4.280421">
+        <ele>131.9</ele>
       </trkpt>
-      <trkpt lat="55.336852" lon="-4.812728">
-        <ele>5.4</ele>
+      <trkpt lat="55.511019" lon="-4.279863">
+        <ele>135.8</ele>
       </trkpt>
-      <trkpt lat="55.3369" lon="-4.812637">
-        <ele>5.5</ele>
+      <trkpt lat="55.510812" lon="-4.279455">
+        <ele>137.6</ele>
       </trkpt>
-      <trkpt lat="55.336915" lon="-4.812532">
-        <ele>5.3</ele>
+      <trkpt lat="55.51058" lon="-4.27909">
+        <ele>139.3</ele>
       </trkpt>
-      <trkpt lat="55.33691" lon="-4.812376">
-        <ele>5.5</ele>
-      </trkpt>
-      <trkpt lat="55.336905" lon="-4.812351">
-        <ele>5.5</ele>
-      </trkpt>
-      <trkpt lat="55.336947" lon="-4.812396">
-        <ele>5.6</ele>
-      </trkpt>
-      <trkpt lat="55.337029" lon="-4.812386">
-        <ele>5.2</ele>
-      </trkpt>
-      <trkpt lat="55.337123" lon="-4.812261">
-        <ele>5.2</ele>
-      </trkpt>
-      <trkpt lat="55.337221" lon="-4.812121">
-        <ele>5.2</ele>
-      </trkpt>
-      <trkpt lat="55.337369" lon="-4.811879">
-        <ele>5.3</ele>
-      </trkpt>
-      <trkpt lat="55.337566" lon="-4.811577">
-        <ele>5.6</ele>
-      </trkpt>
-      <trkpt lat="55.33765" lon="-4.81144">
-        <ele>6.1</ele>
-      </trkpt>
-      <trkpt lat="55.33768" lon="-4.811372">
-        <ele>6.3</ele>
-      </trkpt>
-      <trkpt lat="55.337685" lon="-4.811273">
-        <ele>6.3</ele>
-      </trkpt>
-      <trkpt lat="55.337688" lon="-4.811093">
-        <ele>6.8</ele>
-      </trkpt>
-      <trkpt lat="55.337699" lon="-4.810853">
-        <ele>7.4</ele>
-      </trkpt>
-      <trkpt lat="55.337713" lon="-4.810638">
-        <ele>8.2</ele>
-      </trkpt>
-      <trkpt lat="55.337725" lon="-4.810573">
-        <ele>8.7</ele>
-      </trkpt>
-      <trkpt lat="55.337758" lon="-4.810511">
-        <ele>8.7</ele>
-      </trkpt>
-      <trkpt lat="55.337834" lon="-4.810376">
-        <ele>9.3</ele>
-      </trkpt>
-      <trkpt lat="55.337847" lon="-4.810335">
-        <ele>9.1</ele>
-      </trkpt>
-      <trkpt lat="55.337837" lon="-4.810223">
-        <ele>9.1</ele>
-      </trkpt>
-      <trkpt lat="55.337808" lon="-4.810184">
-        <ele>9.4</ele>
-      </trkpt>
-      <trkpt lat="55.337727" lon="-4.810078">
-        <ele>10.0</ele>
-      </trkpt>
-      <trkpt lat="55.337931" lon="-4.809591">
-        <ele>10.5</ele>
-      </trkpt>
-      <trkpt lat="55.338135" lon="-4.809103">
-        <ele>10.7</ele>
-      </trkpt>
-      <trkpt lat="55.338346" lon="-4.808599">
-        <ele>10.8</ele>
-      </trkpt>
-      <trkpt lat="55.338403" lon="-4.808459">
-        <ele>11.2</ele>
-      </trkpt>
-      <trkpt lat="55.338505" lon="-4.808103">
-        <ele>12.6</ele>
-      </trkpt>
-      <trkpt lat="55.338632" lon="-4.807673">
-        <ele>12.9</ele>
-        <name>Ardlochan Road, South Ayrshire</name>
+      <trkpt lat="55.510418" lon="-4.278837">
+        <ele>140.4</ele>
+        <name>River Ayr Way, East Ayrshire</name>
         <extensions>
           <oa:Extension>
-            <oa:mapZoom>16.1</oa:mapZoom>
+            <oa:mapZoom>16.5</oa:mapZoom>
           </oa:Extension>
         </extensions>
       </trkpt>
-      <trkpt lat="55.338681" lon="-4.807505">
-        <ele>13.0</ele>
+      <trkpt lat="55.510347" lon="-4.278725">
+        <ele>140.9</ele>
       </trkpt>
-      <trkpt lat="55.338453" lon="-4.80713">
-        <ele>13.5</ele>
+      <trkpt lat="55.510114" lon="-4.27836">
+        <ele>142.5</ele>
       </trkpt>
-      <trkpt lat="55.338225" lon="-4.806755">
-        <ele>14.4</ele>
+      <trkpt lat="55.509968" lon="-4.277749">
+        <ele>144.3</ele>
       </trkpt>
-      <trkpt lat="55.337998" lon="-4.80638">
-        <ele>15.4</ele>
+      <trkpt lat="55.509774" lon="-4.277236">
+        <ele>143.9</ele>
       </trkpt>
-      <trkpt lat="55.337659" lon="-4.805891">
-        <ele>17.4</ele>
+      <trkpt lat="55.509561" lon="-4.276942">
+        <ele>142.8</ele>
       </trkpt>
-      <trkpt lat="55.337321" lon="-4.805403">
-        <ele>20.6</ele>
+      <trkpt lat="55.509573" lon="-4.276633">
+        <ele>140.7</ele>
       </trkpt>
-      <trkpt lat="55.336982" lon="-4.804915">
-        <ele>27.1</ele>
+      <trkpt lat="55.509483" lon="-4.276005">
+        <ele>136.7</ele>
       </trkpt>
-      <trkpt lat="55.336728" lon="-4.804374">
-        <ele>30.5</ele>
+      <trkpt lat="55.509556" lon="-4.275512">
+        <ele>132.7</ele>
       </trkpt>
-      <trkpt lat="55.336439" lon="-4.804129">
-        <ele>32.5</ele>
+      <trkpt lat="55.509628" lon="-4.275019">
+        <ele>131.5</ele>
       </trkpt>
-      <trkpt lat="55.336211" lon="-4.803672">
-        <ele>36.3</ele>
+      <trkpt lat="55.509713" lon="-4.274635">
+        <ele>129.6</ele>
       </trkpt>
-      <trkpt lat="55.335983" lon="-4.803215">
-        <ele>39.5</ele>
+      <trkpt lat="55.509797" lon="-4.274252">
+        <ele>127.3</ele>
       </trkpt>
-      <trkpt lat="55.335755" lon="-4.802758">
-        <ele>42.1</ele>
+      <trkpt lat="55.50991" lon="-4.273618">
+        <ele>123.1</ele>
       </trkpt>
-      <trkpt lat="55.335657" lon="-4.802561">
-        <ele>42.8</ele>
-        <name>South Ayrshire, Scotland</name>
+      <trkpt lat="55.510023" lon="-4.272985">
+        <ele>122.6</ele>
+      </trkpt>
+      <trkpt lat="55.510136" lon="-4.272351">
+        <ele>126.5</ele>
+      </trkpt>
+      <trkpt lat="55.510119" lon="-4.272074">
+        <ele>124.6</ele>
+      </trkpt>
+      <trkpt lat="55.510106" lon="-4.272039">
+        <ele>124.5</ele>
+        <name>River Ayr Way, East Ayrshire</name>
         <extensions>
           <oa:Extension>
-            <oa:mapZoom>16.1</oa:mapZoom>
+            <oa:mapZoom>16.5</oa:mapZoom>
           </oa:Extension>
         </extensions>
       </trkpt>
-      <trkpt lat="55.335458" lon="-4.802167">
-        <ele>44.3</ele>
+      <trkpt lat="55.510004" lon="-4.271773">
+        <ele>123.2</ele>
       </trkpt>
-      <trkpt lat="55.335416" lon="-4.801915">
-        <ele>46.0</ele>
+      <trkpt lat="55.509889" lon="-4.271097">
+        <ele>123.1</ele>
       </trkpt>
-      <trkpt lat="55.335456" lon="-4.8016">
-        <ele>47.1</ele>
+      <trkpt lat="55.509913" lon="-4.270572">
+        <ele>123.9</ele>
       </trkpt>
-      <trkpt lat="55.335517" lon="-4.801615">
-        <ele>47.0</ele>
+      <trkpt lat="55.509935" lon="-4.270202">
+        <ele>123.9</ele>
       </trkpt>
-      <trkpt lat="55.335566" lon="-4.801693">
-        <ele>46.8</ele>
+      <trkpt lat="55.51001" lon="-4.269778">
+        <ele>123.8</ele>
       </trkpt>
-      <trkpt lat="55.335608" lon="-4.801773">
-        <ele>46.3</ele>
+      <trkpt lat="55.510183" lon="-4.269647">
+        <ele>124.0</ele>
       </trkpt>
-      <trkpt lat="55.335686" lon="-4.801765">
-        <ele>46.1</ele>
+      <trkpt lat="55.510276" lon="-4.269443">
+        <ele>123.7</ele>
       </trkpt>
-      <trkpt lat="55.33573" lon="-4.801733">
-        <ele>46.0</ele>
+      <trkpt lat="55.510332" lon="-4.269027">
+        <ele>123.9</ele>
       </trkpt>
-      <trkpt lat="55.335775" lon="-4.80166">
-        <ele>45.9</ele>
+      <trkpt lat="55.510252" lon="-4.268853">
+        <ele>123.7</ele>
       </trkpt>
-      <trkpt lat="55.335848" lon="-4.80154">
-        <ele>46.0</ele>
+      <trkpt lat="55.51013" lon="-4.268768">
+        <ele>124.2</ele>
       </trkpt>
-      <trkpt lat="55.336005" lon="-4.801304">
-        <ele>46.1</ele>
+      <trkpt lat="55.509925" lon="-4.268823">
+        <ele>124.6</ele>
       </trkpt>
-      <trkpt lat="55.336269" lon="-4.800909">
-        <ele>46.0</ele>
+      <trkpt lat="55.509682" lon="-4.268281">
+        <ele>124.4</ele>
       </trkpt>
-      <trkpt lat="55.336338" lon="-4.800797">
-        <ele>45.9</ele>
+      <trkpt lat="55.509439" lon="-4.267739">
+        <ele>125.0</ele>
       </trkpt>
-      <trkpt lat="55.336377" lon="-4.800826">
-        <ele>45.8</ele>
+      <trkpt lat="55.509251" lon="-4.267407">
+        <ele>125.3</ele>
       </trkpt>
-      <trkpt lat="55.336513" lon="-4.800916">
-        <ele>45.2</ele>
+      <trkpt lat="55.509062" lon="-4.267074">
+        <ele>123.7</ele>
       </trkpt>
-      <trkpt lat="55.336564" lon="-4.800963">
-        <ele>44.9</ele>
+      <trkpt lat="55.508855" lon="-4.266891">
+        <ele>124.6</ele>
       </trkpt>
-      <trkpt lat="55.336604" lon="-4.80102">
-        <ele>44.6</ele>
+      <trkpt lat="55.508747" lon="-4.266855">
+        <ele>124.4</ele>
       </trkpt>
-      <trkpt lat="55.33687" lon="-4.800583">
-        <ele>48.7</ele>
+      <trkpt lat="55.508414" lon="-4.266819">
+        <ele>124.6</ele>
       </trkpt>
-      <trkpt lat="55.336954" lon="-4.800418">
-        <ele>50.2</ele>
+      <trkpt lat="55.508082" lon="-4.266783">
+        <ele>124.8</ele>
       </trkpt>
-      <trkpt lat="55.337003" lon="-4.800306">
-        <ele>50.2</ele>
+      <trkpt lat="55.507976" lon="-4.266734">
+        <ele>124.7</ele>
       </trkpt>
-      <trkpt lat="55.337116" lon="-4.80002">
-        <ele>50.6</ele>
+      <trkpt lat="55.507762" lon="-4.266312">
+        <ele>125.3</ele>
       </trkpt>
-      <trkpt lat="55.33725" lon="-4.799657">
-        <ele>51.7</ele>
+      <trkpt lat="55.507749" lon="-4.266149">
+        <ele>125.5</ele>
       </trkpt>
-      <trkpt lat="55.337383" lon="-4.799295">
-        <ele>53.1</ele>
+      <trkpt lat="55.507716" lon="-4.265748">
+        <ele>125.6</ele>
       </trkpt>
-      <trkpt lat="55.337571" lon="-4.7988">
-        <ele>53.2</ele>
+      <trkpt lat="55.507683" lon="-4.265347">
+        <ele>125.1</ele>
       </trkpt>
-      <trkpt lat="55.337758" lon="-4.798305">
-        <ele>53.6</ele>
+      <trkpt lat="55.507748" lon="-4.264584">
+        <ele>125.6</ele>
       </trkpt>
-      <trkpt lat="55.337933" lon="-4.797822">
-        <ele>54.2</ele>
+      <trkpt lat="55.507773" lon="-4.264294">
+        <ele>125.6</ele>
       </trkpt>
-      <trkpt lat="55.338108" lon="-4.797338">
-        <ele>54.2</ele>
+      <trkpt lat="55.507926" lon="-4.26361">
+        <ele>126.0</ele>
       </trkpt>
-      <trkpt lat="55.338266" lon="-4.796886">
-        <ele>54.5</ele>
+      <trkpt lat="55.508079" lon="-4.262926">
+        <ele>127.1</ele>
       </trkpt>
-      <trkpt lat="55.338424" lon="-4.796434">
-        <ele>54.3</ele>
+      <trkpt lat="55.508222" lon="-4.262438">
+        <ele>127.3</ele>
       </trkpt>
-      <trkpt lat="55.338583" lon="-4.795981">
-        <ele>55.3</ele>
+      <trkpt lat="55.508246" lon="-4.262212">
+        <ele>127.6</ele>
       </trkpt>
-      <trkpt lat="55.338755" lon="-4.795507">
-        <ele>56.3</ele>
+      <trkpt lat="55.508272" lon="-4.261536">
+        <ele>128.2</ele>
       </trkpt>
-      <trkpt lat="55.338928" lon="-4.795032">
-        <ele>56.8</ele>
+      <trkpt lat="55.508326" lon="-4.260976">
+        <ele>128.4</ele>
       </trkpt>
-      <trkpt lat="55.3391" lon="-4.794556">
-        <ele>56.4</ele>
+      <trkpt lat="55.508253" lon="-4.260584">
+        <ele>127.0</ele>
       </trkpt>
-      <trkpt lat="55.339272" lon="-4.794079">
-        <ele>57.1</ele>
+      <trkpt lat="55.508252" lon="-4.259884">
+        <ele>127.6</ele>
       </trkpt>
-      <trkpt lat="55.339393" lon="-4.793737">
-        <ele>57.2</ele>
-        <name>South Ayrshire, Scotland</name>
+      <trkpt lat="55.508318" lon="-4.259426">
+        <ele>129.0</ele>
+      </trkpt>
+      <trkpt lat="55.508317" lon="-4.259073">
+        <ele>128.8</ele>
+      </trkpt>
+      <trkpt lat="55.508471" lon="-4.258554">
+        <ele>131.6</ele>
+      </trkpt>
+      <trkpt lat="55.508638" lon="-4.258152">
+        <ele>131.7</ele>
+      </trkpt>
+      <trkpt lat="55.508732" lon="-4.257599">
+        <ele>133.2</ele>
+      </trkpt>
+      <trkpt lat="55.508678" lon="-4.257176">
+        <ele>132.5</ele>
+      </trkpt>
+      <trkpt lat="55.508566" lon="-4.256853">
+        <ele>132.5</ele>
+      </trkpt>
+      <trkpt lat="55.508313" lon="-4.256552">
+        <ele>131.2</ele>
+      </trkpt>
+      <trkpt lat="55.508102" lon="-4.256023">
+        <ele>130.2</ele>
+      </trkpt>
+      <trkpt lat="55.508001" lon="-4.255906">
+        <ele>129.8</ele>
+      </trkpt>
+      <trkpt lat="55.507635" lon="-4.255684">
+        <ele>129.1</ele>
+      </trkpt>
+      <trkpt lat="55.507481" lon="-4.255432">
+        <ele>129.4</ele>
+      </trkpt>
+      <trkpt lat="55.507293" lon="-4.255143">
+        <ele>129.7</ele>
+      </trkpt>
+      <trkpt lat="55.507106" lon="-4.254854">
+        <ele>130.4</ele>
+      </trkpt>
+      <trkpt lat="55.506921" lon="-4.254335">
+        <ele>130.8</ele>
+      </trkpt>
+      <trkpt lat="55.506735" lon="-4.253816">
+        <ele>131.0</ele>
+      </trkpt>
+      <trkpt lat="55.506629" lon="-4.253286">
+        <ele>131.4</ele>
+      </trkpt>
+      <trkpt lat="55.506705" lon="-4.253127">
+        <ele>131.5</ele>
+      </trkpt>
+      <trkpt lat="55.50707" lon="-4.253004">
+        <ele>132.7</ele>
+      </trkpt>
+      <trkpt lat="55.507435" lon="-4.252882">
+        <ele>132.7</ele>
+      </trkpt>
+      <trkpt lat="55.507783" lon="-4.252738">
+        <ele>133.0</ele>
+      </trkpt>
+      <trkpt lat="55.508114" lon="-4.252504">
+        <ele>133.9</ele>
+      </trkpt>
+      <trkpt lat="55.508357" lon="-4.252325">
+        <ele>133.8</ele>
+      </trkpt>
+      <trkpt lat="55.508548" lon="-4.252172">
+        <ele>134.1</ele>
+      </trkpt>
+      <trkpt lat="55.508682" lon="-4.252122">
+        <ele>134.6</ele>
+      </trkpt>
+      <trkpt lat="55.508762" lon="-4.251972">
+        <ele>135.0</ele>
+      </trkpt>
+      <trkpt lat="55.5091" lon="-4.25173">
+        <ele>139.8</ele>
+      </trkpt>
+      <trkpt lat="55.509237" lon="-4.25171">
+        <ele>143.3</ele>
+      </trkpt>
+      <trkpt lat="55.509557" lon="-4.251998">
+        <ele>149.2</ele>
+      </trkpt>
+      <trkpt lat="55.509817" lon="-4.251956">
+        <ele>157.5</ele>
+      </trkpt>
+      <trkpt lat="55.509859" lon="-4.251798">
+        <ele>156.0</ele>
+      </trkpt>
+      <trkpt lat="55.509871" lon="-4.251144">
+        <ele>152.9</ele>
+      </trkpt>
+      <trkpt lat="55.509931" lon="-4.250723">
+        <ele>150.6</ele>
+      </trkpt>
+      <trkpt lat="55.509887" lon="-4.250451">
+        <ele>150.6</ele>
+      </trkpt>
+      <trkpt lat="55.509852" lon="-4.249822">
+        <ele>147.8</ele>
+      </trkpt>
+      <trkpt lat="55.509758" lon="-4.249259">
+        <ele>148.0</ele>
+      </trkpt>
+      <trkpt lat="55.509664" lon="-4.248696">
+        <ele>143.3</ele>
+      </trkpt>
+      <trkpt lat="55.509571" lon="-4.248687">
+        <ele>139.6</ele>
+      </trkpt>
+      <trkpt lat="55.509328" lon="-4.249229">
+        <ele>135.3</ele>
+      </trkpt>
+      <trkpt lat="55.509233" lon="-4.249373">
+        <ele>134.9</ele>
+      </trkpt>
+      <trkpt lat="55.509083" lon="-4.249726">
+        <ele>134.1</ele>
+      </trkpt>
+      <trkpt lat="55.508805" lon="-4.249603">
+        <ele>134.5</ele>
+      </trkpt>
+      <trkpt lat="55.508505" lon="-4.249331">
+        <ele>134.8</ele>
+      </trkpt>
+      <trkpt lat="55.508205" lon="-4.249059">
+        <ele>134.9</ele>
+      </trkpt>
+      <trkpt lat="55.507959" lon="-4.248836">
+        <ele>134.3</ele>
+        <name>East Ayrshire, Scotland</name>
         <extensions>
           <oa:Extension>
-            <oa:mapZoom>16.1</oa:mapZoom>
+            <oa:mapZoom>16.5</oa:mapZoom>
           </oa:Extension>
         </extensions>
       </trkpt>
-      <trkpt lat="55.340448" lon="-4.791038">
-        <ele>62.12267</ele>
+      <trkpt lat="55.507905" lon="-4.248787">
+        <ele>134.2</ele>
       </trkpt>
-      <trkpt lat="55.341305" lon="-4.789895">
-        <ele>66.5</ele>
-        <name>Morriston Drive, South Ayrshire</name>
+      <trkpt lat="55.507733" lon="-4.248325">
+        <ele>135.1</ele>
+      </trkpt>
+      <trkpt lat="55.507561" lon="-4.247863">
+        <ele>135.7</ele>
+      </trkpt>
+      <trkpt lat="55.507408" lon="-4.247362">
+        <ele>135.8</ele>
+      </trkpt>
+      <trkpt lat="55.507255" lon="-4.246861">
+        <ele>135.9</ele>
+      </trkpt>
+      <trkpt lat="55.50707" lon="-4.246211">
+        <ele>136.4</ele>
+      </trkpt>
+      <trkpt lat="55.507045" lon="-4.246024">
+        <ele>136.3</ele>
+      </trkpt>
+      <trkpt lat="55.507161" lon="-4.245584">
+        <ele>136.6</ele>
+      </trkpt>
+      <trkpt lat="55.507258" lon="-4.244919">
+        <ele>137.4</ele>
+      </trkpt>
+      <trkpt lat="55.507264" lon="-4.244483">
+        <ele>137.3</ele>
+      </trkpt>
+      <trkpt lat="55.507269" lon="-4.244048">
+        <ele>137.8</ele>
+      </trkpt>
+      <trkpt lat="55.507173" lon="-4.243481">
+        <ele>137.2</ele>
+      </trkpt>
+      <trkpt lat="55.507106" lon="-4.243222">
+        <ele>136.3</ele>
+      </trkpt>
+      <trkpt lat="55.507014" lon="-4.242781">
+        <ele>137.4</ele>
+      </trkpt>
+      <trkpt lat="55.506922" lon="-4.24234">
+        <ele>137.9</ele>
+      </trkpt>
+      <trkpt lat="55.506854" lon="-4.241691">
+        <ele>137.5</ele>
+      </trkpt>
+      <trkpt lat="55.506786" lon="-4.241042">
+        <ele>137.6</ele>
+      </trkpt>
+      <trkpt lat="55.50679" lon="-4.240542">
+        <ele>138.3</ele>
+      </trkpt>
+      <trkpt lat="55.506829" lon="-4.240198">
+        <ele>139.2</ele>
+      </trkpt>
+      <trkpt lat="55.506942" lon="-4.239716">
+        <ele>139.5</ele>
+      </trkpt>
+      <trkpt lat="55.50703" lon="-4.239664">
+        <ele>139.8</ele>
+      </trkpt>
+      <trkpt lat="55.507312" lon="-4.239723">
+        <ele>139.6</ele>
+      </trkpt>
+      <trkpt lat="55.507594" lon="-4.239782">
+        <ele>139.4</ele>
+      </trkpt>
+      <trkpt lat="55.507936" lon="-4.23978">
+        <ele>140.5</ele>
+      </trkpt>
+      <trkpt lat="55.508081" lon="-4.239717">
+        <ele>140.7</ele>
+      </trkpt>
+      <trkpt lat="55.508209" lon="-4.23962">
+        <ele>140.8</ele>
+      </trkpt>
+      <trkpt lat="55.508449" lon="-4.239406">
+        <ele>141.4</ele>
+      </trkpt>
+      <trkpt lat="55.508689" lon="-4.239191">
+        <ele>141.9</ele>
+      </trkpt>
+      <trkpt lat="55.508936" lon="-4.238819">
+        <ele>142.6</ele>
+      </trkpt>
+      <trkpt lat="55.509147" lon="-4.238628">
+        <ele>143.3</ele>
+      </trkpt>
+      <trkpt lat="55.509358" lon="-4.238437">
+        <ele>142.2</ele>
+      </trkpt>
+      <trkpt lat="55.509394" lon="-4.238262">
+        <ele>141.7</ele>
+      </trkpt>
+      <trkpt lat="55.509399" lon="-4.23824">
+        <ele>142.4</ele>
+      </trkpt>
+      <trkpt lat="55.509415" lon="-4.237645">
+        <ele>145.0</ele>
+      </trkpt>
+      <trkpt lat="55.50964" lon="-4.237259">
+        <ele>149.5</ele>
+      </trkpt>
+      <trkpt lat="55.509958" lon="-4.236963">
+        <ele>156.0</ele>
+      </trkpt>
+      <trkpt lat="55.510276" lon="-4.236667">
+        <ele>154.4</ele>
+      </trkpt>
+      <trkpt lat="55.510361" lon="-4.236454">
+        <ele>153.2</ele>
+      </trkpt>
+      <trkpt lat="55.510456" lon="-4.236274">
+        <ele>155.5</ele>
+      </trkpt>
+      <trkpt lat="55.510445" lon="-4.236054">
+        <ele>154.1</ele>
+      </trkpt>
+      <trkpt lat="55.510245" lon="-4.235755">
+        <ele>148.4</ele>
+      </trkpt>
+      <trkpt lat="55.510013" lon="-4.235701">
+        <ele>142.1</ele>
+      </trkpt>
+      <trkpt lat="55.509954" lon="-4.235637">
+        <ele>141.8</ele>
+      </trkpt>
+      <trkpt lat="55.509853" lon="-4.235047">
+        <ele>142.3</ele>
+      </trkpt>
+      <trkpt lat="55.509752" lon="-4.234458">
+        <ele>142.8</ele>
+      </trkpt>
+      <trkpt lat="55.509652" lon="-4.233868">
+        <ele>142.4</ele>
+      </trkpt>
+      <trkpt lat="55.509382" lon="-4.233237">
+        <ele>143.2</ele>
+      </trkpt>
+      <trkpt lat="55.509316" lon="-4.233005">
+        <ele>142.5</ele>
+      </trkpt>
+      <trkpt lat="55.509092" lon="-4.233025">
+        <ele>143.2</ele>
+      </trkpt>
+      <trkpt lat="55.508999" lon="-4.232975">
+        <ele>143.2</ele>
+      </trkpt>
+      <trkpt lat="55.508696" lon="-4.232419">
+        <ele>143.5</ele>
+      </trkpt>
+      <trkpt lat="55.508394" lon="-4.231862">
+        <ele>143.6</ele>
+      </trkpt>
+      <trkpt lat="55.508139" lon="-4.231283">
+        <ele>144.3</ele>
+      </trkpt>
+      <trkpt lat="55.507965" lon="-4.230843">
+        <ele>144.6</ele>
+      </trkpt>
+      <trkpt lat="55.507821" lon="-4.230477">
+        <ele>145.0</ele>
+        <name>River Ayr, East Ayrshire</name>
         <extensions>
           <oa:Extension>
-            <oa:mapZoom>16.1</oa:mapZoom>
+            <oa:mapZoom>16.5</oa:mapZoom>
           </oa:Extension>
         </extensions>
       </trkpt>
-      <trkpt lat="55.341317" lon="-4.78988">
-        <ele>66.7</ele>
+      <trkpt lat="55.507792" lon="-4.230404">
+        <ele>145.1</ele>
       </trkpt>
-      <trkpt lat="55.341545" lon="-4.789607">
-        <ele>62.2</ele>
+      <trkpt lat="55.507698" lon="-4.230017">
+        <ele>145.4</ele>
       </trkpt>
-      <trkpt lat="55.341873" lon="-4.789214">
-        <ele>62.8</ele>
+      <trkpt lat="55.507604" lon="-4.22963">
+        <ele>146.6</ele>
       </trkpt>
-      <trkpt lat="55.3422" lon="-4.788822">
-        <ele>63.2</ele>
+      <trkpt lat="55.507616" lon="-4.229211">
+        <ele>158.3</ele>
       </trkpt>
-      <trkpt lat="55.342528" lon="-4.788414">
-        <ele>64.1</ele>
+      <trkpt lat="55.507519" lon="-4.228702">
+        <ele>167.2</ele>
       </trkpt>
-      <trkpt lat="55.342856" lon="-4.788006">
-        <ele>64.4</ele>
+      <trkpt lat="55.507286" lon="-4.228352">
+        <ele>168.6</ele>
       </trkpt>
-      <trkpt lat="55.342969" lon="-4.787869">
-        <ele>64.6</ele>
+      <trkpt lat="55.507184" lon="-4.228101">
+        <ele>170.6</ele>
       </trkpt>
-      <trkpt lat="55.342969" lon="-4.787868">
-        <ele>64.6</ele>
-        <name>South Ayrshire, Scotland</name>
+      <trkpt lat="55.507236" lon="-4.227969">
+        <ele>171.5</ele>
+      </trkpt>
+      <trkpt lat="55.507248" lon="-4.227825">
+        <ele>173.1</ele>
+      </trkpt>
+      <trkpt lat="55.50744" lon="-4.22741">
+        <ele>177.2</ele>
+      </trkpt>
+      <trkpt lat="55.507435" lon="-4.227292">
+        <ele>177.5</ele>
+      </trkpt>
+      <trkpt lat="55.507267" lon="-4.226648">
+        <ele>178.5</ele>
+      </trkpt>
+      <trkpt lat="55.507098" lon="-4.226005">
+        <ele>179.6</ele>
+      </trkpt>
+      <trkpt lat="55.506929" lon="-4.225361">
+        <ele>180.3</ele>
+      </trkpt>
+      <trkpt lat="55.50676" lon="-4.224718">
+        <ele>181.7</ele>
+      </trkpt>
+      <trkpt lat="55.506794" lon="-4.22461">
+        <ele>182.1</ele>
+      </trkpt>
+      <trkpt lat="55.507102" lon="-4.224109">
+        <ele>182.9</ele>
+      </trkpt>
+      <trkpt lat="55.507411" lon="-4.223608">
+        <ele>184.0</ele>
+      </trkpt>
+      <trkpt lat="55.507719" lon="-4.223107">
+        <ele>185.2</ele>
+      </trkpt>
+      <trkpt lat="55.508027" lon="-4.222607">
+        <ele>186.4</ele>
+      </trkpt>
+      <trkpt lat="55.508335" lon="-4.222106">
+        <ele>187.1</ele>
+      </trkpt>
+      <trkpt lat="55.508643" lon="-4.221605">
+        <ele>187.8</ele>
+      </trkpt>
+      <trkpt lat="55.508871" lon="-4.221218">
+        <ele>188.6</ele>
+      </trkpt>
+      <trkpt lat="55.5091" lon="-4.220832">
+        <ele>188.7</ele>
+      </trkpt>
+      <trkpt lat="55.509328" lon="-4.220445">
+        <ele>189.2</ele>
+      </trkpt>
+      <trkpt lat="55.509507" lon="-4.220143">
+        <ele>189.3</ele>
+      </trkpt>
+      <trkpt lat="55.509747" lon="-4.219515">
+        <ele>191.4</ele>
+      </trkpt>
+      <trkpt lat="55.509725" lon="-4.21927">
+        <ele>192.6</ele>
+      </trkpt>
+      <trkpt lat="55.509544" lon="-4.218768">
+        <ele>193.4</ele>
+      </trkpt>
+      <trkpt lat="55.509512" lon="-4.218514">
+        <ele>193.6</ele>
+      </trkpt>
+      <trkpt lat="55.509355" lon="-4.217926">
+        <ele>194.3</ele>
+      </trkpt>
+      <trkpt lat="55.509398" lon="-4.217524">
+        <ele>194.4</ele>
+      </trkpt>
+      <trkpt lat="55.509441" lon="-4.217122">
+        <ele>194.4</ele>
+      </trkpt>
+      <trkpt lat="55.509395" lon="-4.216725">
+        <ele>194.4</ele>
+      </trkpt>
+      <trkpt lat="55.509494" lon="-4.216048">
+        <ele>194.0</ele>
+      </trkpt>
+      <trkpt lat="55.509657" lon="-4.215765">
+        <ele>194.3</ele>
+      </trkpt>
+      <trkpt lat="55.509791" lon="-4.215651">
+        <ele>194.1</ele>
+      </trkpt>
+      <trkpt lat="55.510057" lon="-4.215671">
+        <ele>193.6</ele>
+      </trkpt>
+      <trkpt lat="55.510098" lon="-4.215477">
+        <ele>193.2</ele>
+      </trkpt>
+      <trkpt lat="55.510085" lon="-4.214816">
+        <ele>194.2</ele>
+      </trkpt>
+      <trkpt lat="55.509998" lon="-4.214466">
+        <ele>192.1</ele>
+      </trkpt>
+      <trkpt lat="55.509981" lon="-4.214178">
+        <ele>191.0</ele>
+      </trkpt>
+      <trkpt lat="55.50987" lon="-4.213848">
+        <ele>190.2</ele>
+      </trkpt>
+      <trkpt lat="55.509866" lon="-4.213645">
+        <ele>190.5</ele>
+      </trkpt>
+      <trkpt lat="55.509919" lon="-4.21315">
+        <ele>190.7</ele>
+      </trkpt>
+      <trkpt lat="55.509878" lon="-4.212774">
+        <ele>191.0</ele>
+        <name>River Ayr Way, East Ayrshire</name>
         <extensions>
           <oa:Extension>
-            <oa:mapZoom>16.1</oa:mapZoom>
+            <oa:mapZoom>16.5</oa:mapZoom>
           </oa:Extension>
         </extensions>
       </trkpt>
-      <trkpt lat="55.343125" lon="-4.787678">
-        <ele>64.9</ele>
+      <trkpt lat="55.509875" lon="-4.212742">
+        <ele>191.1</ele>
       </trkpt>
-      <trkpt lat="55.343394" lon="-4.78735">
-        <ele>65.4</ele>
+      <trkpt lat="55.509885" lon="-4.212565">
+        <ele>191.4</ele>
       </trkpt>
-      <trkpt lat="55.343663" lon="-4.787022">
-        <ele>66.1</ele>
+      <trkpt lat="55.510029" lon="-4.212284">
+        <ele>191.2</ele>
       </trkpt>
-      <trkpt lat="55.343921" lon="-4.786699">
-        <ele>66.8</ele>
+      <trkpt lat="55.510037" lon="-4.212033">
+        <ele>191.7</ele>
       </trkpt>
-      <trkpt lat="55.344179" lon="-4.786376">
-        <ele>67.1</ele>
+      <trkpt lat="55.509992" lon="-4.211826">
+        <ele>193.1</ele>
       </trkpt>
-      <trkpt lat="55.344522" lon="-4.785949">
-        <ele>67.8</ele>
+      <trkpt lat="55.510023" lon="-4.211186">
+        <ele>192.9</ele>
       </trkpt>
-      <trkpt lat="55.344771" lon="-4.785647">
-        <ele>68.6</ele>
+      <trkpt lat="55.510259" lon="-4.211074">
+        <ele>192.5</ele>
       </trkpt>
-      <trkpt lat="55.345019" lon="-4.785346">
-        <ele>68.7</ele>
+      <trkpt lat="55.510526" lon="-4.210715">
+        <ele>192.5</ele>
       </trkpt>
-      <trkpt lat="55.345246" lon="-4.785056">
-        <ele>69.1</ele>
+      <trkpt lat="55.510627" lon="-4.210653">
+        <ele>192.1</ele>
       </trkpt>
-      <trkpt lat="55.345472" lon="-4.784767">
-        <ele>69.8</ele>
+      <trkpt lat="55.51082" lon="-4.210694">
+        <ele>193.2</ele>
       </trkpt>
-      <trkpt lat="55.345662" lon="-4.784498">
-        <ele>70.1</ele>
+      <trkpt lat="55.51113" lon="-4.210474">
+        <ele>191.5</ele>
       </trkpt>
-      <trkpt lat="55.345852" lon="-4.78423">
-        <ele>71.4</ele>
+      <trkpt lat="55.511329" lon="-4.210393">
+        <ele>192.0</ele>
       </trkpt>
-      <trkpt lat="55.346128" lon="-4.783817">
-        <ele>71.8</ele>
+      <trkpt lat="55.511408" lon="-4.210202">
+        <ele>191.0</ele>
       </trkpt>
-      <trkpt lat="55.346452" lon="-4.783306">
-        <ele>71.7</ele>
+      <trkpt lat="55.511592" lon="-4.209951">
+        <ele>191.1</ele>
       </trkpt>
-      <trkpt lat="55.346721" lon="-4.782839">
-        <ele>70.6</ele>
+      <trkpt lat="55.51162" lon="-4.209641">
+        <ele>188.3</ele>
       </trkpt>
-      <trkpt lat="55.346686" lon="-4.782766">
-        <ele>68.7</ele>
+      <trkpt lat="55.511496" lon="-4.209561">
+        <ele>182.8</ele>
       </trkpt>
-      <trkpt lat="55.346681" lon="-4.782742">
-        <ele>68.7</ele>
+      <trkpt lat="55.511469" lon="-4.209415">
+        <ele>182.2</ele>
       </trkpt>
-      <trkpt lat="55.346679" lon="-4.782704">
-        <ele>68.8</ele>
+      <trkpt lat="55.511321" lon="-4.209112">
+        <ele>175.6</ele>
       </trkpt>
-      <trkpt lat="55.346687" lon="-4.782643">
-        <ele>69.5</ele>
+      <trkpt lat="55.511105" lon="-4.208947">
+        <ele>170.6</ele>
       </trkpt>
-      <trkpt lat="55.34671" lon="-4.782571">
-        <ele>69.4</ele>
-        <name>Mochrum Wood, South Ayrshire</name>
+      <trkpt lat="55.510889" lon="-4.208783">
+        <ele>166.0</ele>
+      </trkpt>
+      <trkpt lat="55.510992" lon="-4.208091">
+        <ele>164.7</ele>
+      </trkpt>
+      <trkpt lat="55.511096" lon="-4.207399">
+        <ele>164.7</ele>
+      </trkpt>
+      <trkpt lat="55.511199" lon="-4.206707">
+        <ele>165.4</ele>
+      </trkpt>
+      <trkpt lat="55.511302" lon="-4.206015">
+        <ele>166.3</ele>
+      </trkpt>
+      <trkpt lat="55.511255" lon="-4.205275">
+        <ele>166.0</ele>
+      </trkpt>
+      <trkpt lat="55.511207" lon="-4.204536">
+        <ele>166.5</ele>
+      </trkpt>
+      <trkpt lat="55.511237" lon="-4.204342">
+        <ele>166.4</ele>
+      </trkpt>
+      <trkpt lat="55.511502" lon="-4.204054">
+        <ele>166.2</ele>
+      </trkpt>
+      <trkpt lat="55.511813" lon="-4.203925">
+        <ele>166.4</ele>
+      </trkpt>
+      <trkpt lat="55.512124" lon="-4.203795">
+        <ele>166.4</ele>
+      </trkpt>
+      <trkpt lat="55.512362" lon="-4.203716">
+        <ele>168.1</ele>
+      </trkpt>
+      <trkpt lat="55.5126" lon="-4.203636">
+        <ele>171.8</ele>
+      </trkpt>
+      <trkpt lat="55.51292" lon="-4.203323">
+        <ele>169.5</ele>
+      </trkpt>
+      <trkpt lat="55.513272" lon="-4.202995">
+        <ele>171.0</ele>
+      </trkpt>
+      <trkpt lat="55.513623" lon="-4.202667">
+        <ele>169.8</ele>
+      </trkpt>
+      <trkpt lat="55.513848" lon="-4.202227">
+        <ele>172.6</ele>
+      </trkpt>
+      <trkpt lat="55.513869" lon="-4.201705">
+        <ele>168.9</ele>
+      </trkpt>
+      <trkpt lat="55.513837" lon="-4.201263">
+        <ele>168.0</ele>
+      </trkpt>
+      <trkpt lat="55.513622" lon="-4.200848">
+        <ele>167.8</ele>
+      </trkpt>
+      <trkpt lat="55.513406" lon="-4.200433">
+        <ele>168.2</ele>
+      </trkpt>
+      <trkpt lat="55.513186" lon="-4.200117">
+        <ele>168.4</ele>
+      </trkpt>
+      <trkpt lat="55.512911" lon="-4.199567">
+        <ele>168.1</ele>
+      </trkpt>
+      <trkpt lat="55.512852" lon="-4.199106">
+        <ele>168.5</ele>
+      </trkpt>
+      <trkpt lat="55.512786" lon="-4.198726">
+        <ele>168.9</ele>
+      </trkpt>
+      <trkpt lat="55.512535" lon="-4.198155">
+        <ele>168.6</ele>
+      </trkpt>
+      <trkpt lat="55.512405" lon="-4.197707">
+        <ele>168.8</ele>
+      </trkpt>
+      <trkpt lat="55.512341" lon="-4.197057">
+        <ele>168.8</ele>
+      </trkpt>
+      <trkpt lat="55.512363" lon="-4.196874">
+        <ele>169.2</ele>
+      </trkpt>
+      <trkpt lat="55.512507" lon="-4.196189">
+        <ele>169.0</ele>
+      </trkpt>
+      <trkpt lat="55.512617" lon="-4.195879">
+        <ele>168.9</ele>
+      </trkpt>
+      <trkpt lat="55.512798" lon="-4.195505">
+        <ele>168.9</ele>
+      </trkpt>
+      <trkpt lat="55.512979" lon="-4.195131">
+        <ele>168.9</ele>
+      </trkpt>
+      <trkpt lat="55.513166" lon="-4.194683">
+        <ele>169.2</ele>
+      </trkpt>
+      <trkpt lat="55.513375" lon="-4.194386">
+        <ele>170.0</ele>
+      </trkpt>
+      <trkpt lat="55.513584" lon="-4.194089">
+        <ele>169.7</ele>
+      </trkpt>
+      <trkpt lat="55.51371" lon="-4.194017">
+        <ele>169.6</ele>
+      </trkpt>
+      <trkpt lat="55.513898" lon="-4.193734">
+        <ele>169.5</ele>
+      </trkpt>
+      <trkpt lat="55.514086" lon="-4.193452">
+        <ele>169.6</ele>
+      </trkpt>
+      <trkpt lat="55.514355" lon="-4.193108">
+        <ele>170.0</ele>
+      </trkpt>
+      <trkpt lat="55.514625" lon="-4.192764">
+        <ele>169.6</ele>
+      </trkpt>
+      <trkpt lat="55.514923" lon="-4.192586">
+        <ele>170.2</ele>
+      </trkpt>
+      <trkpt lat="55.515222" lon="-4.192408">
+        <ele>173.6</ele>
+      </trkpt>
+      <trkpt lat="55.51552" lon="-4.19223">
+        <ele>176.2</ele>
+      </trkpt>
+      <trkpt lat="55.515741" lon="-4.191789">
+        <ele>171.4</ele>
+      </trkpt>
+      <trkpt lat="55.515962" lon="-4.191348">
+        <ele>171.5</ele>
+      </trkpt>
+      <trkpt lat="55.516147" lon="-4.190753">
+        <ele>170.9</ele>
+      </trkpt>
+      <trkpt lat="55.516332" lon="-4.190157">
+        <ele>170.6</ele>
+      </trkpt>
+      <trkpt lat="55.516442" lon="-4.189803">
+        <ele>171.6</ele>
+      </trkpt>
+      <trkpt lat="55.516542" lon="-4.189579">
+        <ele>171.4</ele>
+      </trkpt>
+      <trkpt lat="55.516775" lon="-4.189241">
+        <ele>171.7</ele>
+      </trkpt>
+      <trkpt lat="55.516873" lon="-4.189103">
+        <ele>171.5</ele>
+      </trkpt>
+      <trkpt lat="55.517062" lon="-4.188719">
+        <ele>171.5</ele>
+      </trkpt>
+      <trkpt lat="55.517251" lon="-4.188335">
+        <ele>171.9</ele>
+      </trkpt>
+      <trkpt lat="55.517458" lon="-4.188153">
+        <ele>174.0</ele>
+      </trkpt>
+      <trkpt lat="55.51767" lon="-4.187665">
+        <ele>174.0</ele>
+      </trkpt>
+      <trkpt lat="55.517883" lon="-4.187176">
+        <ele>173.2</ele>
+      </trkpt>
+      <trkpt lat="55.518096" lon="-4.186688">
+        <ele>172.2</ele>
+      </trkpt>
+      <trkpt lat="55.51827" lon="-4.186288">
+        <ele>173.9</ele>
+        <name>River Ayr, East Ayrshire</name>
         <extensions>
           <oa:Extension>
-            <oa:mapZoom>16.1</oa:mapZoom>
+            <oa:mapZoom>15.4</oa:mapZoom>
           </oa:Extension>
         </extensions>
       </trkpt>
-      <trkpt lat="55.346687" lon="-4.782643">
-        <ele>69.5</ele>
+      <trkpt lat="55.518308" lon="-4.1862">
+        <ele>174.3</ele>
       </trkpt>
-      <trkpt lat="55.346679" lon="-4.782704">
-        <ele>68.8</ele>
+      <trkpt lat="55.518266" lon="-4.185798">
+        <ele>173.4</ele>
       </trkpt>
-      <trkpt lat="55.346681" lon="-4.782742">
-        <ele>68.7</ele>
+      <trkpt lat="55.518223" lon="-4.185395">
+        <ele>172.5</ele>
       </trkpt>
-      <trkpt lat="55.346686" lon="-4.782766">
-        <ele>68.7</ele>
+      <trkpt lat="55.518138" lon="-4.18495">
+        <ele>172.4</ele>
       </trkpt>
-      <trkpt lat="55.346721" lon="-4.782839">
-        <ele>70.6</ele>
+      <trkpt lat="55.518053" lon="-4.184505">
+        <ele>172.7</ele>
       </trkpt>
-      <trkpt lat="55.346895" lon="-4.782549">
-        <ele>73.0</ele>
+      <trkpt lat="55.517822" lon="-4.184172">
+        <ele>172.3</ele>
       </trkpt>
-      <trkpt lat="55.347069" lon="-4.782259">
-        <ele>73.3</ele>
+      <trkpt lat="55.517591" lon="-4.18384">
+        <ele>172.6</ele>
       </trkpt>
-      <trkpt lat="55.347306" lon="-4.781889">
-        <ele>74.0</ele>
+      <trkpt lat="55.517423" lon="-4.183362">
+        <ele>172.7</ele>
       </trkpt>
-      <trkpt lat="55.347544" lon="-4.781519">
-        <ele>74.2</ele>
+      <trkpt lat="55.517255" lon="-4.182883">
+        <ele>171.7</ele>
       </trkpt>
-      <trkpt lat="55.347812" lon="-4.781061">
-        <ele>75.0</ele>
+      <trkpt lat="55.517318" lon="-4.18222">
+        <ele>172.4</ele>
       </trkpt>
-      <trkpt lat="55.348017" lon="-4.780715">
-        <ele>75.5</ele>
+      <trkpt lat="55.517299" lon="-4.182147">
+        <ele>172.2</ele>
       </trkpt>
-      <trkpt lat="55.348221" lon="-4.780368">
-        <ele>76.2</ele>
+      <trkpt lat="55.517235" lon="-4.182059">
+        <ele>172.5</ele>
       </trkpt>
-      <trkpt lat="55.348433" lon="-4.780019">
-        <ele>76.8</ele>
+      <trkpt lat="55.517182" lon="-4.182003">
+        <ele>173.4</ele>
       </trkpt>
-      <trkpt lat="55.348644" lon="-4.779683">
-        <ele>77.7</ele>
+      <trkpt lat="55.517138" lon="-4.181521">
+        <ele>173.6</ele>
       </trkpt>
-      <trkpt lat="55.348879" lon="-4.779289">
-        <ele>78.0</ele>
+      <trkpt lat="55.517093" lon="-4.181039">
+        <ele>173.6</ele>
       </trkpt>
-      <trkpt lat="55.349113" lon="-4.778895">
-        <ele>78.6</ele>
+      <trkpt lat="55.517066" lon="-4.180418">
+        <ele>173.2</ele>
       </trkpt>
-      <trkpt lat="55.349385" lon="-4.778448">
-        <ele>79.1</ele>
+      <trkpt lat="55.517087" lon="-4.180063">
+        <ele>173.3</ele>
       </trkpt>
-      <trkpt lat="55.349544" lon="-4.77815">
-        <ele>80.1</ele>
+      <trkpt lat="55.517142" lon="-4.179838">
+        <ele>173.9</ele>
       </trkpt>
-      <trkpt lat="55.349697" lon="-4.777825">
-        <ele>80.0</ele>
+      <trkpt lat="55.517357" lon="-4.179349">
+        <ele>174.9</ele>
       </trkpt>
-      <trkpt lat="55.349803" lon="-4.777575">
-        <ele>80.8</ele>
+      <trkpt lat="55.517571" lon="-4.17886">
+        <ele>176.0</ele>
       </trkpt>
-      <trkpt lat="55.349893" lon="-4.777323">
-        <ele>81.7</ele>
+      <trkpt lat="55.517621" lon="-4.178682">
+        <ele>175.5</ele>
       </trkpt>
-      <trkpt lat="55.349943" lon="-4.777164">
-        <ele>80.4</ele>
+      <trkpt lat="55.517685" lon="-4.178178">
+        <ele>175.2</ele>
       </trkpt>
-      <trkpt lat="55.349992" lon="-4.77699">
-        <ele>81.8</ele>
+      <trkpt lat="55.517672" lon="-4.177809">
+        <ele>174.8</ele>
       </trkpt>
-      <trkpt lat="55.350034" lon="-4.776808">
-        <ele>80.6</ele>
+      <trkpt lat="55.517639" lon="-4.177325">
+        <ele>175.2</ele>
       </trkpt>
-      <trkpt lat="55.350109" lon="-4.776421">
-        <ele>81.4</ele>
+      <trkpt lat="55.517624" lon="-4.17714">
+        <ele>175.0</ele>
       </trkpt>
-      <trkpt lat="55.350166" lon="-4.77608">
-        <ele>83.3</ele>
+      <trkpt lat="55.517628" lon="-4.176853">
+        <ele>175.3</ele>
       </trkpt>
-      <trkpt lat="55.350194" lon="-4.775898">
-        <ele>81.8</ele>
-        <name>Culzean Country Park, South Ayrshire</name>
+      <trkpt lat="55.517552" lon="-4.176713">
+        <ele>174.5</ele>
+      </trkpt>
+      <trkpt lat="55.517418" lon="-4.17601">
+        <ele>175.2</ele>
+      </trkpt>
+      <trkpt lat="55.517274" lon="-4.175603">
+        <ele>175.4</ele>
+      </trkpt>
+      <trkpt lat="55.517129" lon="-4.175196">
+        <ele>175.6</ele>
+      </trkpt>
+      <trkpt lat="55.516929" lon="-4.174574">
+        <ele>176.0</ele>
+      </trkpt>
+      <trkpt lat="55.516897" lon="-4.174418">
+        <ele>176.1</ele>
+      </trkpt>
+      <trkpt lat="55.516909" lon="-4.174347">
+        <ele>176.0</ele>
+      </trkpt>
+      <trkpt lat="55.516985" lon="-4.174241">
+        <ele>176.2</ele>
+      </trkpt>
+      <trkpt lat="55.517258" lon="-4.174029">
+        <ele>176.2</ele>
+      </trkpt>
+      <trkpt lat="55.517422" lon="-4.173767">
+        <ele>176.2</ele>
+      </trkpt>
+      <trkpt lat="55.517682" lon="-4.173243">
+        <ele>176.2</ele>
+      </trkpt>
+      <trkpt lat="55.517829" lon="-4.172818">
+        <ele>176.6</ele>
+      </trkpt>
+      <trkpt lat="55.517975" lon="-4.172394">
+        <ele>177.0</ele>
+      </trkpt>
+      <trkpt lat="55.518119" lon="-4.172011">
+        <ele>176.6</ele>
+      </trkpt>
+      <trkpt lat="55.518263" lon="-4.171629">
+        <ele>176.9</ele>
+      </trkpt>
+      <trkpt lat="55.518308" lon="-4.171218">
+        <ele>176.6</ele>
+      </trkpt>
+      <trkpt lat="55.518488" lon="-4.170716">
+        <ele>177.1</ele>
+      </trkpt>
+      <trkpt lat="55.518732" lon="-4.170369">
+        <ele>177.5</ele>
+      </trkpt>
+      <trkpt lat="55.518885" lon="-4.170284">
+        <ele>177.5</ele>
+      </trkpt>
+      <trkpt lat="55.519113" lon="-4.170334">
+        <ele>177.7</ele>
+      </trkpt>
+      <trkpt lat="55.519204" lon="-4.170407">
+        <ele>179.9</ele>
+      </trkpt>
+      <trkpt lat="55.519221" lon="-4.170321">
+        <ele>180.4</ele>
+      </trkpt>
+      <trkpt lat="55.519274" lon="-4.170043">
+        <ele>179.2</ele>
+      </trkpt>
+      <trkpt lat="55.519354" lon="-4.169786">
+        <ele>180.0</ele>
+        <name>B743, East Ayrshire</name>
         <extensions>
           <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
+            <oa:mapZoom>16.2</oa:mapZoom>
           </oa:Extension>
         </extensions>
       </trkpt>
-      <trkpt lat="55.350601" lon="-4.77612">
-        <ele>92.0681</ele>
+      <trkpt lat="55.519272" lon="-4.169736">
+        <ele>179.3</ele>
       </trkpt>
-      <trkpt lat="55.351212" lon="-4.776218">
-        <ele>96.0</ele>
-        <name>Culzean Country Park, South Ayrshire</name>
+      <trkpt lat="55.519284" lon="-4.169674">
+        <ele>179.4</ele>
+      </trkpt>
+      <trkpt lat="55.519481" lon="-4.169097">
+        <ele>180.1</ele>
+      </trkpt>
+      <trkpt lat="55.519678" lon="-4.16852">
+        <ele>180.9</ele>
+      </trkpt>
+      <trkpt lat="55.519875" lon="-4.167943">
+        <ele>182.8</ele>
+      </trkpt>
+      <trkpt lat="55.519624" lon="-4.167949">
+        <ele>181.4</ele>
+      </trkpt>
+      <trkpt lat="55.519373" lon="-4.167954">
+        <ele>181.5</ele>
+      </trkpt>
+      <trkpt lat="55.51901" lon="-4.168222">
+        <ele>180.5</ele>
+      </trkpt>
+      <trkpt lat="55.518588" lon="-4.168261">
+        <ele>180.0</ele>
+      </trkpt>
+      <trkpt lat="55.518479" lon="-4.16823">
+        <ele>178.1</ele>
+      </trkpt>
+      <trkpt lat="55.518456" lon="-4.168226">
+        <ele>178.1</ele>
+      </trkpt>
+      <trkpt lat="55.518243" lon="-4.168205">
+        <ele>178.2</ele>
+      </trkpt>
+      <trkpt lat="55.518247" lon="-4.168165">
+        <ele>178.2</ele>
+      </trkpt>
+      <trkpt lat="55.518319" lon="-4.16743">
+        <ele>178.6</ele>
+      </trkpt>
+      <trkpt lat="55.518398" lon="-4.167046">
+        <ele>178.1</ele>
+      </trkpt>
+      <trkpt lat="55.518478" lon="-4.166663">
+        <ele>178.3</ele>
+      </trkpt>
+      <trkpt lat="55.518424" lon="-4.166106">
+        <ele>178.5</ele>
+      </trkpt>
+      <trkpt lat="55.51837" lon="-4.16555">
+        <ele>178.8</ele>
+      </trkpt>
+      <trkpt lat="55.518315" lon="-4.164993">
+        <ele>178.4</ele>
+      </trkpt>
+      <trkpt lat="55.518152" lon="-4.164492">
+        <ele>178.9</ele>
+      </trkpt>
+      <trkpt lat="55.517886" lon="-4.163871">
+        <ele>179.2</ele>
+      </trkpt>
+      <trkpt lat="55.517553" lon="-4.16337">
+        <ele>179.4</ele>
+      </trkpt>
+      <trkpt lat="55.51733" lon="-4.162971">
+        <ele>179.8</ele>
+      </trkpt>
+      <trkpt lat="55.517275" lon="-4.162586">
+        <ele>179.4</ele>
+      </trkpt>
+      <trkpt lat="55.517265" lon="-4.162469">
+        <ele>179.6</ele>
+      </trkpt>
+      <trkpt lat="55.517362" lon="-4.16211">
+        <ele>179.3</ele>
+      </trkpt>
+      <trkpt lat="55.517369" lon="-4.161749">
+        <ele>179.5</ele>
+      </trkpt>
+      <trkpt lat="55.517554" lon="-4.161107">
+        <ele>180.2</ele>
+      </trkpt>
+      <trkpt lat="55.517603" lon="-4.160578">
+        <ele>180.4</ele>
+      </trkpt>
+      <trkpt lat="55.517652" lon="-4.160049">
+        <ele>180.8</ele>
+      </trkpt>
+      <trkpt lat="55.517746" lon="-4.159292">
+        <ele>181.1</ele>
+      </trkpt>
+      <trkpt lat="55.517871" lon="-4.158647">
+        <ele>181.5</ele>
+      </trkpt>
+      <trkpt lat="55.517879" lon="-4.157888">
+        <ele>182.0</ele>
+      </trkpt>
+      <trkpt lat="55.517789" lon="-4.157505">
+        <ele>182.4</ele>
+      </trkpt>
+      <trkpt lat="55.51763" lon="-4.157184">
+        <ele>184.0</ele>
+      </trkpt>
+      <trkpt lat="55.51747" lon="-4.156863">
+        <ele>184.4</ele>
+      </trkpt>
+      <trkpt lat="55.51744" lon="-4.156192">
+        <ele>184.8</ele>
+      </trkpt>
+      <trkpt lat="55.517302" lon="-4.155596">
+        <ele>187.4</ele>
+      </trkpt>
+      <trkpt lat="55.517358" lon="-4.155285">
+        <ele>186.8</ele>
+      </trkpt>
+      <trkpt lat="55.517344" lon="-4.154822">
+        <ele>188.2</ele>
+      </trkpt>
+      <trkpt lat="55.517419" lon="-4.154264">
+        <ele>190.0</ele>
+      </trkpt>
+      <trkpt lat="55.517379" lon="-4.153822">
+        <ele>188.9</ele>
+      </trkpt>
+      <trkpt lat="55.517129" lon="-4.153384">
+        <ele>190.4</ele>
+      </trkpt>
+      <trkpt lat="55.517117" lon="-4.153086">
+        <ele>188.7</ele>
+      </trkpt>
+      <trkpt lat="55.517069" lon="-4.152724">
+        <ele>189.4</ele>
+      </trkpt>
+      <trkpt lat="55.517059" lon="-4.152222">
+        <ele>189.7</ele>
+      </trkpt>
+      <trkpt lat="55.516953" lon="-4.151763">
+        <ele>188.5</ele>
+      </trkpt>
+      <trkpt lat="55.516775" lon="-4.151431">
+        <ele>188.8</ele>
+      </trkpt>
+      <trkpt lat="55.516598" lon="-4.151099">
+        <ele>189.3</ele>
+      </trkpt>
+      <trkpt lat="55.516316" lon="-4.150698">
+        <ele>188.4</ele>
+      </trkpt>
+      <trkpt lat="55.515958" lon="-4.15041">
+        <ele>189.2</ele>
+      </trkpt>
+      <trkpt lat="55.515761" lon="-4.150128">
+        <ele>190.0</ele>
+      </trkpt>
+      <trkpt lat="55.515572" lon="-4.149595">
+        <ele>190.9</ele>
+      </trkpt>
+      <trkpt lat="55.515551" lon="-4.149146">
+        <ele>189.6</ele>
+      </trkpt>
+      <trkpt lat="55.515577" lon="-4.149056">
+        <ele>188.8</ele>
+      </trkpt>
+      <trkpt lat="55.515642" lon="-4.148827">
+        <ele>188.3</ele>
+      </trkpt>
+      <trkpt lat="55.515645" lon="-4.148467">
+        <ele>187.5</ele>
+      </trkpt>
+      <trkpt lat="55.515696" lon="-4.148188">
+        <ele>187.5</ele>
+      </trkpt>
+      <trkpt lat="55.515862" lon="-4.147846">
+        <ele>186.9</ele>
+      </trkpt>
+      <trkpt lat="55.516037" lon="-4.147652">
+        <ele>186.9</ele>
+      </trkpt>
+      <trkpt lat="55.516094" lon="-4.147272">
+        <ele>187.2</ele>
+      </trkpt>
+      <trkpt lat="55.516088" lon="-4.14661">
+        <ele>188.2</ele>
+      </trkpt>
+      <trkpt lat="55.516082" lon="-4.145947">
+        <ele>187.6</ele>
+      </trkpt>
+      <trkpt lat="55.51591" lon="-4.145322">
+        <ele>188.3</ele>
+      </trkpt>
+      <trkpt lat="55.515696" lon="-4.144969">
+        <ele>188.6</ele>
+      </trkpt>
+      <trkpt lat="55.515514" lon="-4.144609">
+        <ele>188.8</ele>
+      </trkpt>
+      <trkpt lat="55.515333" lon="-4.144249">
+        <ele>188.7</ele>
+      </trkpt>
+      <trkpt lat="55.515069" lon="-4.143905">
+        <ele>189.0</ele>
+      </trkpt>
+      <trkpt lat="55.514806" lon="-4.143561">
+        <ele>188.4</ele>
+      </trkpt>
+      <trkpt lat="55.514579" lon="-4.143502">
+        <ele>189.4</ele>
+      </trkpt>
+      <trkpt lat="55.514353" lon="-4.143442">
+        <ele>191.4</ele>
+      </trkpt>
+      <trkpt lat="55.514083" lon="-4.14317">
+        <ele>191.2</ele>
+      </trkpt>
+      <trkpt lat="55.5139" lon="-4.143168">
+        <ele>194.2</ele>
+      </trkpt>
+      <trkpt lat="55.513813" lon="-4.143081">
+        <ele>193.7</ele>
+      </trkpt>
+      <trkpt lat="55.513487" lon="-4.142802">
+        <ele>192.8</ele>
+      </trkpt>
+      <trkpt lat="55.513285" lon="-4.142311">
+        <ele>191.0</ele>
+      </trkpt>
+      <trkpt lat="55.513092" lon="-4.142077">
+        <ele>190.5</ele>
+      </trkpt>
+      <trkpt lat="55.5129" lon="-4.141842">
+        <ele>191.0</ele>
+      </trkpt>
+      <trkpt lat="55.512771" lon="-4.141397">
+        <ele>189.5</ele>
+      </trkpt>
+      <trkpt lat="55.512586" lon="-4.141128">
+        <ele>189.1</ele>
+      </trkpt>
+      <trkpt lat="55.512455" lon="-4.140493">
+        <ele>189.1</ele>
+      </trkpt>
+      <trkpt lat="55.512324" lon="-4.139858">
+        <ele>189.1</ele>
+      </trkpt>
+      <trkpt lat="55.512241" lon="-4.139581">
+        <ele>188.9</ele>
+      </trkpt>
+      <trkpt lat="55.512143" lon="-4.139525">
+        <ele>189.7</ele>
+      </trkpt>
+      <trkpt lat="55.511897" lon="-4.139555">
+        <ele>190.6</ele>
+      </trkpt>
+      <trkpt lat="55.511598" lon="-4.139711">
+        <ele>191.1</ele>
+      </trkpt>
+      <trkpt lat="55.511424" lon="-4.139641">
+        <ele>193.3</ele>
+      </trkpt>
+      <trkpt lat="55.511343" lon="-4.139556">
+        <ele>194.2</ele>
+      </trkpt>
+      <trkpt lat="55.511301" lon="-4.139072">
+        <ele>189.4</ele>
+      </trkpt>
+      <trkpt lat="55.511351" lon="-4.138559">
+        <ele>189.6</ele>
+      </trkpt>
+      <trkpt lat="55.511443" lon="-4.13817">
+        <ele>190.0</ele>
+      </trkpt>
+      <trkpt lat="55.511535" lon="-4.13778">
+        <ele>189.9</ele>
+      </trkpt>
+      <trkpt lat="55.511586" lon="-4.137245">
+        <ele>190.1</ele>
+      </trkpt>
+      <trkpt lat="55.511593" lon="-4.136919">
+        <ele>190.2</ele>
+      </trkpt>
+      <trkpt lat="55.51152" lon="-4.136622">
+        <ele>190.1</ele>
+      </trkpt>
+      <trkpt lat="55.511294" lon="-4.136256">
+        <ele>190.6</ele>
+      </trkpt>
+      <trkpt lat="55.511114" lon="-4.136206">
+        <ele>190.7</ele>
+      </trkpt>
+      <trkpt lat="55.510956" lon="-4.13626">
+        <ele>190.6</ele>
+      </trkpt>
+      <trkpt lat="55.510872" lon="-4.136261">
+        <ele>190.9</ele>
+      </trkpt>
+      <trkpt lat="55.510817" lon="-4.136016">
+        <ele>190.3</ele>
+      </trkpt>
+      <trkpt lat="55.510792" lon="-4.136025">
+        <ele>190.3</ele>
+      </trkpt>
+      <trkpt lat="55.510691" lon="-4.13606">
+        <ele>190.8</ele>
+      </trkpt>
+      <trkpt lat="55.510605" lon="-4.136171">
+        <ele>190.1</ele>
+      </trkpt>
+      <trkpt lat="55.510419" lon="-4.136452">
+        <ele>190.4</ele>
+      </trkpt>
+      <trkpt lat="55.510325" lon="-4.136504">
+        <ele>191.0</ele>
+      </trkpt>
+      <trkpt lat="55.510241" lon="-4.136531">
+        <ele>191.1</ele>
+      </trkpt>
+      <trkpt lat="55.510136" lon="-4.136455">
+        <ele>191.1</ele>
+      </trkpt>
+      <trkpt lat="55.510023" lon="-4.136293">
+        <ele>191.1</ele>
+      </trkpt>
+      <trkpt lat="55.509939" lon="-4.13611">
+        <ele>190.7</ele>
+      </trkpt>
+      <trkpt lat="55.509907" lon="-4.135884">
+        <ele>190.8</ele>
+      </trkpt>
+      <trkpt lat="55.509944" lon="-4.13537">
+        <ele>190.6</ele>
+      </trkpt>
+      <trkpt lat="55.510026" lon="-4.13498">
+        <ele>190.8</ele>
+      </trkpt>
+      <trkpt lat="55.51003" lon="-4.134749">
+        <ele>190.9</ele>
+      </trkpt>
+      <trkpt lat="55.510032" lon="-4.13425">
+        <ele>191.0</ele>
+      </trkpt>
+      <trkpt lat="55.510027" lon="-4.134109">
+        <ele>190.9</ele>
+      </trkpt>
+      <trkpt lat="55.510028" lon="-4.13388">
+        <ele>192.2</ele>
+      </trkpt>
+      <trkpt lat="55.509822" lon="-4.133921">
+        <ele>192.7</ele>
+      </trkpt>
+      <trkpt lat="55.509522" lon="-4.13417">
+        <ele>192.7</ele>
+      </trkpt>
+      <trkpt lat="55.509461" lon="-4.134195">
+        <ele>193.0</ele>
+        <name>A70, East Ayrshire</name>
         <extensions>
           <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.35121" lon="-4.77622">
-        <ele>96.0</ele>
-      </trkpt>
-      <trkpt lat="55.351172" lon="-4.776326">
-        <ele>95.7</ele>
-      </trkpt>
-      <trkpt lat="55.351177" lon="-4.776483">
-        <ele>95.2</ele>
-      </trkpt>
-      <trkpt lat="55.351204" lon="-4.776557">
-        <ele>94.9</ele>
-      </trkpt>
-      <trkpt lat="55.351259" lon="-4.776613">
-        <ele>94.5</ele>
-      </trkpt>
-      <trkpt lat="55.351406" lon="-4.776618">
-        <ele>93.4</ele>
-      </trkpt>
-      <trkpt lat="55.351543" lon="-4.776632">
-        <ele>92.4</ele>
-      </trkpt>
-      <trkpt lat="55.351568" lon="-4.776629">
-        <ele>92.2</ele>
-      </trkpt>
-      <trkpt lat="55.351592" lon="-4.776632">
-        <ele>92.1</ele>
-        <name>Culzean Country Park, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.351679" lon="-4.776641">
-        <ele>91.5</ele>
-      </trkpt>
-      <trkpt lat="55.351881" lon="-4.776707">
-        <ele>89.8</ele>
-      </trkpt>
-      <trkpt lat="55.352089" lon="-4.776793">
-        <ele>87.8</ele>
-      </trkpt>
-      <trkpt lat="55.352383" lon="-4.777275">
-        <ele>85.1</ele>
-      </trkpt>
-      <trkpt lat="55.352572" lon="-4.777586">
-        <ele>83.3</ele>
-        <name>Culzean Country Park, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.352677" lon="-4.777758">
-        <ele>82.3</ele>
-      </trkpt>
-      <trkpt lat="55.352971" lon="-4.778241">
-        <ele>78.3</ele>
-      </trkpt>
-      <trkpt lat="55.353265" lon="-4.778724">
-        <ele>73.9</ele>
-      </trkpt>
-      <trkpt lat="55.353367" lon="-4.778892">
-        <ele>72.3</ele>
-      </trkpt>
-      <trkpt lat="55.353681" lon="-4.779437">
-        <ele>67.5</ele>
-      </trkpt>
-      <trkpt lat="55.353995" lon="-4.779982">
-        <ele>62.4</ele>
-      </trkpt>
-      <trkpt lat="55.35409" lon="-4.780259">
-        <ele>60.1</ele>
-      </trkpt>
-      <trkpt lat="55.354161" lon="-4.780678">
-        <ele>58.0</ele>
-      </trkpt>
-      <trkpt lat="55.354233" lon="-4.781097">
-        <ele>55.6</ele>
-      </trkpt>
-      <trkpt lat="55.354333" lon="-4.78147">
-        <ele>52.8</ele>
-      </trkpt>
-      <trkpt lat="55.354433" lon="-4.781844">
-        <ele>49.6</ele>
-      </trkpt>
-      <trkpt lat="55.35448" lon="-4.782299">
-        <ele>47.1</ele>
-      </trkpt>
-      <trkpt lat="55.354539" lon="-4.782365">
-        <ele>45.5</ele>
-      </trkpt>
-      <trkpt lat="55.354647" lon="-4.782398">
-        <ele>44.1</ele>
-      </trkpt>
-      <trkpt lat="55.354786" lon="-4.782414">
-        <ele>42.0</ele>
-      </trkpt>
-      <trkpt lat="55.354945" lon="-4.782417">
-        <ele>39.9</ele>
-      </trkpt>
-      <trkpt lat="55.354992" lon="-4.782334">
-        <ele>39.2</ele>
-      </trkpt>
-      <trkpt lat="55.355106" lon="-4.782169">
-        <ele>38.0</ele>
-      </trkpt>
-      <trkpt lat="55.355074" lon="-4.782099">
-        <ele>38.6</ele>
-        <name>Culzean Country Park, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.355106" lon="-4.782169">
-        <ele>38.0</ele>
-      </trkpt>
-      <trkpt lat="55.355143" lon="-4.782216">
-        <ele>37.7</ele>
-      </trkpt>
-      <trkpt lat="55.355167" lon="-4.782247">
-        <ele>37.4</ele>
-      </trkpt>
-      <trkpt lat="55.355234" lon="-4.782283">
-        <ele>36.7</ele>
-      </trkpt>
-      <trkpt lat="55.355293" lon="-4.782319">
-        <ele>36.2</ele>
-      </trkpt>
-      <trkpt lat="55.355413" lon="-4.782394">
-        <ele>35.1</ele>
-      </trkpt>
-      <trkpt lat="55.355527" lon="-4.782433">
-        <ele>34.5</ele>
-      </trkpt>
-      <trkpt lat="55.355609" lon="-4.78239">
-        <ele>34.4</ele>
-      </trkpt>
-      <trkpt lat="55.355667" lon="-4.782333">
-        <ele>34.3</ele>
-      </trkpt>
-      <trkpt lat="55.355738" lon="-4.78217">
-        <ele>34.3</ele>
-      </trkpt>
-      <trkpt lat="55.355877" lon="-4.781894">
-        <ele>34.1</ele>
-      </trkpt>
-      <trkpt lat="55.355897" lon="-4.78186">
-        <ele>34.1</ele>
-      </trkpt>
-      <trkpt lat="55.356008" lon="-4.78168">
-        <ele>33.9</ele>
-      </trkpt>
-      <trkpt lat="55.356034" lon="-4.781638">
-        <ele>33.8</ele>
-      </trkpt>
-      <trkpt lat="55.356124" lon="-4.781483">
-        <ele>33.4</ele>
-      </trkpt>
-      <trkpt lat="55.356186" lon="-4.781378">
-        <ele>33.0</ele>
-      </trkpt>
-      <trkpt lat="55.356376" lon="-4.78115">
-        <ele>30.9</ele>
-      </trkpt>
-      <trkpt lat="55.356493" lon="-4.780943">
-        <ele>28.5</ele>
-      </trkpt>
-      <trkpt lat="55.35654" lon="-4.780861">
-        <ele>27.7</ele>
-      </trkpt>
-      <trkpt lat="55.356563" lon="-4.780819">
-        <ele>27.6</ele>
-      </trkpt>
-      <trkpt lat="55.356602" lon="-4.780744">
-        <ele>27.6</ele>
-      </trkpt>
-      <trkpt lat="55.356663" lon="-4.78063">
-        <ele>27.7</ele>
-      </trkpt>
-      <trkpt lat="55.356691" lon="-4.780557">
-        <ele>27.8</ele>
-      </trkpt>
-      <trkpt lat="55.356738" lon="-4.780438">
-        <ele>27.8</ele>
-        <name>Culzean Country Park, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.356691" lon="-4.780557">
-        <ele>27.8</ele>
-      </trkpt>
-      <trkpt lat="55.3568" lon="-4.780685">
-        <ele>25.8</ele>
-      </trkpt>
-      <trkpt lat="55.356887" lon="-4.780802">
-        <ele>17.2</ele>
-      </trkpt>
-      <trkpt lat="55.356947" lon="-4.780666">
-        <ele>15.1</ele>
-      </trkpt>
-      <trkpt lat="55.357155" lon="-4.780948">
-        <ele>4.7</ele>
-      </trkpt>
-      <trkpt lat="55.357204" lon="-4.780861">
-        <ele>4.8</ele>
-      </trkpt>
-      <trkpt lat="55.357236" lon="-4.780784">
-        <ele>4.8</ele>
-        <name>Culzean Country Park, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.357262" lon="-4.78072">
-        <ele>4.8</ele>
-      </trkpt>
-      <trkpt lat="55.357271" lon="-4.780704">
-        <ele>4.8</ele>
-      </trkpt>
-      <trkpt lat="55.357281" lon="-4.780675">
-        <ele>4.7</ele>
-      </trkpt>
-      <trkpt lat="55.357321" lon="-4.780577">
-        <ele>4.7</ele>
-      </trkpt>
-      <trkpt lat="55.357374" lon="-4.780469">
-        <ele>4.5</ele>
-      </trkpt>
-      <trkpt lat="55.357465" lon="-4.78034">
-        <ele>3.5</ele>
-      </trkpt>
-      <trkpt lat="55.357622" lon="-4.780171">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.357905" lon="-4.779735">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.358141" lon="-4.7794">
-        <ele>2.3</ele>
-      </trkpt>
-      <trkpt lat="55.358378" lon="-4.779065">
-        <ele>2.1</ele>
-      </trkpt>
-      <trkpt lat="55.358582" lon="-4.778759">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.358785" lon="-4.778453">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.358929" lon="-4.778141">
-        <ele>1.7</ele>
-      </trkpt>
-      <trkpt lat="55.358959" lon="-4.777692">
-        <ele>1.6</ele>
-      </trkpt>
-      <trkpt lat="55.358962" lon="-4.777263">
-        <ele>1.2</ele>
-      </trkpt>
-      <trkpt lat="55.358962" lon="-4.776768">
-        <ele>1.6</ele>
-      </trkpt>
-      <trkpt lat="55.359025" lon="-4.776345">
-        <ele>2.1</ele>
-      </trkpt>
-      <trkpt lat="55.359162" lon="-4.776013">
-        <ele>1.7</ele>
-      </trkpt>
-      <trkpt lat="55.359239" lon="-4.775831">
-        <ele>1.8</ele>
-        <name>Mochrum Wood, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.359358" lon="-4.775545">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.359484" lon="-4.775226">
-        <ele>1.8</ele>
-      </trkpt>
-      <trkpt lat="55.359754" lon="-4.774953">
-        <ele>1.7</ele>
-      </trkpt>
-      <trkpt lat="55.360024" lon="-4.774679">
-        <ele>1.8</ele>
-      </trkpt>
-      <trkpt lat="55.360383" lon="-4.774334">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.360742" lon="-4.773989">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.361123" lon="-4.773699">
-        <ele>1.8</ele>
-      </trkpt>
-      <trkpt lat="55.361426" lon="-4.773467">
-        <ele>1.9</ele>
-        <name>Firth of Clyde, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.361504" lon="-4.773407">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.361825" lon="-4.773227">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.362146" lon="-4.773046">
-        <ele>1.7</ele>
-      </trkpt>
-      <trkpt lat="55.362467" lon="-4.772865">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.362877" lon="-4.772586">
-        <ele>1.2</ele>
-      </trkpt>
-      <trkpt lat="55.363287" lon="-4.772306">
-        <ele>1.7</ele>
-      </trkpt>
-      <trkpt lat="55.363645" lon="-4.772196">
-        <ele>1.7</ele>
-      </trkpt>
-      <trkpt lat="55.364003" lon="-4.772085">
-        <ele>1.8</ele>
-      </trkpt>
-      <trkpt lat="55.364361" lon="-4.771975">
-        <ele>1.6</ele>
-      </trkpt>
-      <trkpt lat="55.364397" lon="-4.771964">
-        <ele>1.6</ele>
-        <name>Croy Beach, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.364719" lon="-4.771864">
-        <ele>1.3</ele>
-      </trkpt>
-      <trkpt lat="55.365089" lon="-4.771742">
-        <ele>1.4</ele>
-      </trkpt>
-      <trkpt lat="55.365459" lon="-4.771619">
-        <ele>1.6</ele>
-      </trkpt>
-      <trkpt lat="55.365828" lon="-4.771497">
-        <ele>1.5</ele>
-      </trkpt>
-      <trkpt lat="55.366184" lon="-4.771364">
-        <ele>1.6</ele>
-      </trkpt>
-      <trkpt lat="55.36654" lon="-4.77123">
-        <ele>1.5</ele>
-      </trkpt>
-      <trkpt lat="55.366895" lon="-4.771097">
-        <ele>1.7</ele>
-      </trkpt>
-      <trkpt lat="55.367189" lon="-4.770941">
-        <ele>1.7</ele>
-      </trkpt>
-      <trkpt lat="55.367483" lon="-4.770785">
-        <ele>2.0</ele>
-      </trkpt>
-      <trkpt lat="55.367777" lon="-4.770629">
-        <ele>1.6</ele>
-      </trkpt>
-      <trkpt lat="55.368126" lon="-4.770552">
-        <ele>1.2</ele>
-      </trkpt>
-      <trkpt lat="55.368476" lon="-4.770474">
-        <ele>1.2</ele>
-      </trkpt>
-      <trkpt lat="55.368825" lon="-4.770396">
-        <ele>1.3</ele>
-      </trkpt>
-      <trkpt lat="55.369169" lon="-4.77031">
-        <ele>1.4</ele>
-      </trkpt>
-      <trkpt lat="55.369514" lon="-4.770223">
-        <ele>1.4</ele>
-      </trkpt>
-      <trkpt lat="55.369858" lon="-4.770137">
-        <ele>1.4</ele>
-      </trkpt>
-      <trkpt lat="55.37028" lon="-4.77002">
-        <ele>1.4</ele>
-      </trkpt>
-      <trkpt lat="55.370702" lon="-4.769904">
-        <ele>1.5</ele>
-      </trkpt>
-      <trkpt lat="55.370978" lon="-4.769827">
-        <ele>1.5</ele>
-        <name>Croy Beach, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.371124" lon="-4.769787">
-        <ele>1.5</ele>
-      </trkpt>
-      <trkpt lat="55.371548" lon="-4.769709">
-        <ele>1.4</ele>
-      </trkpt>
-      <trkpt lat="55.371971" lon="-4.769631">
-        <ele>1.5</ele>
-      </trkpt>
-      <trkpt lat="55.372395" lon="-4.769553">
-        <ele>1.8</ele>
-      </trkpt>
-      <trkpt lat="55.372822" lon="-4.769537">
-        <ele>1.8</ele>
-      </trkpt>
-      <trkpt lat="55.373248" lon="-4.76952">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.373552" lon="-4.769573">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.373855" lon="-4.769625">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.374158" lon="-4.769678">
-        <ele>2.0</ele>
-      </trkpt>
-      <trkpt lat="55.374592" lon="-4.76982">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.375026" lon="-4.769962">
-        <ele>2.2</ele>
-      </trkpt>
-      <trkpt lat="55.375357" lon="-4.770087">
-        <ele>2.1</ele>
-      </trkpt>
-      <trkpt lat="55.375687" lon="-4.770212">
-        <ele>2.0</ele>
-      </trkpt>
-      <trkpt lat="55.376018" lon="-4.770337">
-        <ele>1.4</ele>
-      </trkpt>
-      <trkpt lat="55.376348" lon="-4.770462">
-        <ele>1.3</ele>
-      </trkpt>
-      <trkpt lat="55.376652" lon="-4.770618">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.376955" lon="-4.770774">
-        <ele>2.1</ele>
-      </trkpt>
-      <trkpt lat="55.377259" lon="-4.77093">
-        <ele>1.7</ele>
-      </trkpt>
-      <trkpt lat="55.377586" lon="-4.771042">
-        <ele>1.5</ele>
-      </trkpt>
-      <trkpt lat="55.377913" lon="-4.771155">
-        <ele>1.2</ele>
-      </trkpt>
-      <trkpt lat="55.378152" lon="-4.771243">
-        <ele>1.2</ele>
-      </trkpt>
-      <trkpt lat="55.378391" lon="-4.77133">
-        <ele>1.1</ele>
-      </trkpt>
-      <trkpt lat="55.378466" lon="-4.77131">
-        <ele>1.1</ele>
-        <name>Firth of Clyde, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.378728" lon="-4.771238">
-        <ele>0.8</ele>
-      </trkpt>
-      <trkpt lat="55.379065" lon="-4.771147">
-        <ele>1.6</ele>
-      </trkpt>
-      <trkpt lat="55.37929" lon="-4.771013">
-        <ele>3.7</ele>
-      </trkpt>
-      <trkpt lat="55.379515" lon="-4.77088">
-        <ele>4.1</ele>
-      </trkpt>
-      <trkpt lat="55.379771" lon="-4.770742">
-        <ele>3.3</ele>
-      </trkpt>
-      <trkpt lat="55.380027" lon="-4.770604">
-        <ele>1.2</ele>
-      </trkpt>
-      <trkpt lat="55.380378" lon="-4.770454">
-        <ele>1.2</ele>
-      </trkpt>
-      <trkpt lat="55.380728" lon="-4.770287">
-        <ele>1.7</ele>
-      </trkpt>
-      <trkpt lat="55.380986" lon="-4.770216">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.381245" lon="-4.770145">
-        <ele>2.2</ele>
-      </trkpt>
-      <trkpt lat="55.381624" lon="-4.770154">
-        <ele>2.0</ele>
-      </trkpt>
-      <trkpt lat="55.382003" lon="-4.770162">
-        <ele>2.2</ele>
-      </trkpt>
-      <trkpt lat="55.38236" lon="-4.770251">
-        <ele>2.1</ele>
-      </trkpt>
-      <trkpt lat="55.382717" lon="-4.77034">
-        <ele>2.1</ele>
-      </trkpt>
-      <trkpt lat="55.383074" lon="-4.770429">
-        <ele>2.1</ele>
-      </trkpt>
-      <trkpt lat="55.383373" lon="-4.770513">
-        <ele>1.9</ele>
-      </trkpt>
-      <trkpt lat="55.38355" lon="-4.770562">
-        <ele>2.2</ele>
-        <name>Firth of Clyde, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.383671" lon="-4.770596">
-        <ele>2.4</ele>
-      </trkpt>
-      <trkpt lat="55.38397" lon="-4.770679">
-        <ele>1.8</ele>
-      </trkpt>
-      <trkpt lat="55.384362" lon="-4.770788">
-        <ele>1.0</ele>
-      </trkpt>
-      <trkpt lat="55.384754" lon="-4.770896">
-        <ele>0.4</ele>
-      </trkpt>
-      <trkpt lat="55.385145" lon="-4.771005">
-        <ele>0.3</ele>
-      </trkpt>
-      <trkpt lat="55.385423" lon="-4.771138">
-        <ele>0.8</ele>
-      </trkpt>
-      <trkpt lat="55.3857" lon="-4.771272">
-        <ele>0.8</ele>
-      </trkpt>
-      <trkpt lat="55.38602" lon="-4.771401">
-        <ele>0.5</ele>
-      </trkpt>
-      <trkpt lat="55.38634" lon="-4.77153">
-        <ele>0.2</ele>
-      </trkpt>
-      <trkpt lat="55.386636" lon="-4.771512">
-        <ele>2.6</ele>
-      </trkpt>
-      <trkpt lat="55.386736" lon="-4.771493">
-        <ele>2.7</ele>
-      </trkpt>
-      <trkpt lat="55.386938" lon="-4.771421">
-        <ele>6.6</ele>
-      </trkpt>
-      <trkpt lat="55.386992" lon="-4.771383">
-        <ele>7.2</ele>
-      </trkpt>
-      <trkpt lat="55.387185" lon="-4.771162">
-        <ele>10.1</ele>
-      </trkpt>
-      <trkpt lat="55.387221" lon="-4.771014">
-        <ele>11.5</ele>
-      </trkpt>
-      <trkpt lat="55.387199" lon="-4.770918">
-        <ele>11.7</ele>
-      </trkpt>
-      <trkpt lat="55.387112" lon="-4.770832">
-        <ele>13.1</ele>
-      </trkpt>
-      <trkpt lat="55.386872" lon="-4.770659">
-        <ele>17.0</ele>
-      </trkpt>
-      <trkpt lat="55.386551" lon="-4.770223">
-        <ele>22.8</ele>
-      </trkpt>
-      <trkpt lat="55.386537" lon="-4.770213">
-        <ele>23.0</ele>
-        <name>South Ayrshire, Scotland</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.386407" lon="-4.770118">
-        <ele>25.2</ele>
-      </trkpt>
-      <trkpt lat="55.386067" lon="-4.769826">
-        <ele>31.1</ele>
-      </trkpt>
-      <trkpt lat="55.385991" lon="-4.769725">
-        <ele>33.0</ele>
-      </trkpt>
-      <trkpt lat="55.385991" lon="-4.769624">
-        <ele>35.0</ele>
-      </trkpt>
-      <trkpt lat="55.386018" lon="-4.769509">
-        <ele>35.0</ele>
-      </trkpt>
-      <trkpt lat="55.386091" lon="-4.769423">
-        <ele>36.4</ele>
-      </trkpt>
-      <trkpt lat="55.386162" lon="-4.76938">
-        <ele>37.0</ele>
-      </trkpt>
-      <trkpt lat="55.386355" lon="-4.769322">
-        <ele>38.9</ele>
-      </trkpt>
-      <trkpt lat="55.38654" lon="-4.769298">
-        <ele>40.8</ele>
-      </trkpt>
-      <trkpt lat="55.386682" lon="-4.769313">
-        <ele>41.7</ele>
-      </trkpt>
-      <trkpt lat="55.386766" lon="-4.769327">
-        <ele>43.1</ele>
-      </trkpt>
-      <trkpt lat="55.386889" lon="-4.769404">
-        <ele>45.5</ele>
-      </trkpt>
-      <trkpt lat="55.387049" lon="-4.769543">
-        <ele>47.9</ele>
-      </trkpt>
-      <trkpt lat="55.387223" lon="-4.769749">
-        <ele>49.5</ele>
-      </trkpt>
-      <trkpt lat="55.38734" lon="-4.769826">
-        <ele>49.8</ele>
-      </trkpt>
-      <trkpt lat="55.38749" lon="-4.770055">
-        <ele>47.7</ele>
-      </trkpt>
-      <trkpt lat="55.387844" lon="-4.77042">
-        <ele>43.6</ele>
-      </trkpt>
-      <trkpt lat="55.387925" lon="-4.770453">
-        <ele>43.0</ele>
-      </trkpt>
-      <trkpt lat="55.387977" lon="-4.770448">
-        <ele>42.9</ele>
-      </trkpt>
-      <trkpt lat="55.38801" lon="-4.770391">
-        <ele>42.9</ele>
-      </trkpt>
-      <trkpt lat="55.388108" lon="-4.770233">
-        <ele>43.2</ele>
-      </trkpt>
-      <trkpt lat="55.38817" lon="-4.77018">
-        <ele>43.1</ele>
-      </trkpt>
-      <trkpt lat="55.388257" lon="-4.77017">
-        <ele>42.3</ele>
-      </trkpt>
-      <trkpt lat="55.388342" lon="-4.770194">
-        <ele>41.5</ele>
-      </trkpt>
-      <trkpt lat="55.388345" lon="-4.770195">
-        <ele>41.5</ele>
-        <name>South Ayrshire, Scotland</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.388453" lon="-4.770228">
-        <ele>40.6</ele>
-      </trkpt>
-      <trkpt lat="55.388625" lon="-4.770343">
-        <ele>39.1</ele>
-      </trkpt>
-      <trkpt lat="55.38893" lon="-4.770554">
-        <ele>36.2</ele>
-      </trkpt>
-      <trkpt lat="55.38909" lon="-4.770846">
-        <ele>31.8</ele>
-      </trkpt>
-      <trkpt lat="55.389147" lon="-4.77099">
-        <ele>30.7</ele>
-      </trkpt>
-      <trkpt lat="55.389226" lon="-4.771076">
-        <ele>28.3</ele>
-      </trkpt>
-      <trkpt lat="55.389305" lon="-4.771148">
-        <ele>27.5</ele>
-      </trkpt>
-      <trkpt lat="55.389398" lon="-4.771148">
-        <ele>27.1</ele>
-      </trkpt>
-      <trkpt lat="55.389466" lon="-4.771066">
-        <ele>27.3</ele>
-      </trkpt>
-      <trkpt lat="55.38958" lon="-4.770947">
-        <ele>27.3</ele>
-      </trkpt>
-      <trkpt lat="55.389969" lon="-4.770956">
-        <ele>22.5</ele>
-      </trkpt>
-      <trkpt lat="55.390072" lon="-4.770937">
-        <ele>22.4</ele>
-      </trkpt>
-      <trkpt lat="55.390122" lon="-4.770923">
-        <ele>22.6</ele>
-      </trkpt>
-      <trkpt lat="55.390312" lon="-4.770443">
-        <ele>24.3</ele>
-      </trkpt>
-      <trkpt lat="55.390383" lon="-4.770386">
-        <ele>24.7</ele>
-      </trkpt>
-      <trkpt lat="55.390423" lon="-4.770396">
-        <ele>24.5</ele>
-      </trkpt>
-      <trkpt lat="55.39044" lon="-4.770429">
-        <ele>24.1</ele>
-      </trkpt>
-      <trkpt lat="55.390467" lon="-4.770511">
-        <ele>23.4</ele>
-      </trkpt>
-      <trkpt lat="55.390535" lon="-4.77076">
-        <ele>22.5</ele>
-      </trkpt>
-      <trkpt lat="55.390568" lon="-4.77086">
-        <ele>22.4</ele>
-      </trkpt>
-      <trkpt lat="55.39062" lon="-4.770927">
-        <ele>22.4</ele>
-      </trkpt>
-      <trkpt lat="55.390687" lon="-4.770942">
-        <ele>22.6</ele>
-      </trkpt>
-      <trkpt lat="55.390788" lon="-4.770927">
-        <ele>22.2</ele>
-      </trkpt>
-      <trkpt lat="55.391136" lon="-4.770798">
-        <ele>22.9</ele>
-      </trkpt>
-      <trkpt lat="55.391542" lon="-4.770659">
-        <ele>23.3</ele>
-      </trkpt>
-      <trkpt lat="55.391901" lon="-4.770583">
-        <ele>23.3</ele>
-      </trkpt>
-      <trkpt lat="55.392269" lon="-4.770391">
-        <ele>23.9</ele>
-      </trkpt>
-      <trkpt lat="55.392467" lon="-4.77042">
-        <ele>23.8</ele>
-      </trkpt>
-      <trkpt lat="55.392707" lon="-4.770362">
-        <ele>24.0</ele>
-      </trkpt>
-      <trkpt lat="55.39287" lon="-4.770271">
-        <ele>23.4</ele>
-      </trkpt>
-      <trkpt lat="55.392892" lon="-4.77017">
-        <ele>23.5</ele>
-      </trkpt>
-      <trkpt lat="55.392883" lon="-4.770008">
-        <ele>24.0</ele>
-      </trkpt>
-      <trkpt lat="55.392828" lon="-4.769437">
-        <ele>25.2</ele>
-      </trkpt>
-      <trkpt lat="55.392772" lon="-4.768867">
-        <ele>25.1</ele>
-      </trkpt>
-      <trkpt lat="55.392821" lon="-4.768359">
-        <ele>24.1</ele>
-      </trkpt>
-      <trkpt lat="55.392829" lon="-4.768">
-        <ele>25.3</ele>
-      </trkpt>
-      <trkpt lat="55.392881" lon="-4.767641">
-        <ele>26.5</ele>
-      </trkpt>
-      <trkpt lat="55.392949" lon="-4.767392">
-        <ele>27.0</ele>
-      </trkpt>
-      <trkpt lat="55.392981" lon="-4.767344">
-        <ele>26.8</ele>
-      </trkpt>
-      <trkpt lat="55.392995" lon="-4.767363">
-        <ele>26.5</ele>
-      </trkpt>
-      <trkpt lat="55.393041" lon="-4.76743">
-        <ele>26.2</ele>
-      </trkpt>
-      <trkpt lat="55.393074" lon="-4.767502">
-        <ele>26.6</ele>
-      </trkpt>
-      <trkpt lat="55.393101" lon="-4.767626">
-        <ele>26.7</ele>
-      </trkpt>
-      <trkpt lat="55.393082" lon="-4.76777">
-        <ele>26.6</ele>
-      </trkpt>
-      <trkpt lat="55.393009" lon="-4.767981">
-        <ele>25.8</ele>
-      </trkpt>
-      <trkpt lat="55.392973" lon="-4.768235">
-        <ele>25.6</ele>
-      </trkpt>
-      <trkpt lat="55.392969" lon="-4.768418">
-        <ele>24.9</ele>
-      </trkpt>
-      <trkpt lat="55.392981" lon="-4.768599">
-        <ele>25.5</ele>
-      </trkpt>
-      <trkpt lat="55.393073" lon="-4.768948">
-        <ele>27.6</ele>
-        <name>South Ayrshire, Scotland</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.393085" lon="-4.768992">
-        <ele>27.9</ele>
-      </trkpt>
-      <trkpt lat="55.393132" lon="-4.769141">
-        <ele>28.7</ele>
-      </trkpt>
-      <trkpt lat="55.393202" lon="-4.769255">
-        <ele>29.4</ele>
-      </trkpt>
-      <trkpt lat="55.393297" lon="-4.76939">
-        <ele>29.6</ele>
-      </trkpt>
-      <trkpt lat="55.393596" lon="-4.769701">
-        <ele>29.4</ele>
-      </trkpt>
-      <trkpt lat="55.393803" lon="-4.769964">
-        <ele>30.1</ele>
-      </trkpt>
-      <trkpt lat="55.394019" lon="-4.770158">
-        <ele>30.4</ele>
-      </trkpt>
-      <trkpt lat="55.394236" lon="-4.770352">
-        <ele>29.8</ele>
-      </trkpt>
-      <trkpt lat="55.394407" lon="-4.770487">
-        <ele>29.6</ele>
-      </trkpt>
-      <trkpt lat="55.394519" lon="-4.770539">
-        <ele>29.6</ele>
-      </trkpt>
-      <trkpt lat="55.394769" lon="-4.770544">
-        <ele>28.6</ele>
-      </trkpt>
-      <trkpt lat="55.394883" lon="-4.770501">
-        <ele>28.2</ele>
-      </trkpt>
-      <trkpt lat="55.395006" lon="-4.770372">
-        <ele>28.5</ele>
-      </trkpt>
-      <trkpt lat="55.395215" lon="-4.770032">
-        <ele>31.3</ele>
-      </trkpt>
-      <trkpt lat="55.395414" lon="-4.769821">
-        <ele>32.3</ele>
-      </trkpt>
-      <trkpt lat="55.395547" lon="-4.769749">
-        <ele>33.5</ele>
-      </trkpt>
-      <trkpt lat="55.395705" lon="-4.769639">
-        <ele>35.2</ele>
-      </trkpt>
-      <trkpt lat="55.39582" lon="-4.769512">
-        <ele>36.8</ele>
-      </trkpt>
-      <trkpt lat="55.39595" lon="-4.76876">
-        <ele>42.3</ele>
-      </trkpt>
-      <trkpt lat="55.396304" lon="-4.768809">
-        <ele>43.9</ele>
-      </trkpt>
-      <trkpt lat="55.396657" lon="-4.768858">
-        <ele>44.5</ele>
-      </trkpt>
-      <trkpt lat="55.396846" lon="-4.768528">
-        <ele>47.7</ele>
-        <name>South Ayrshire, Scotland</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.396923" lon="-4.768394">
-        <ele>49.0</ele>
-      </trkpt>
-      <trkpt lat="55.397189" lon="-4.767929">
-        <ele>53.3</ele>
-      </trkpt>
-      <trkpt lat="55.397454" lon="-4.767465">
-        <ele>57.8</ele>
-      </trkpt>
-      <trkpt lat="55.39772" lon="-4.767001">
-        <ele>61.5</ele>
-      </trkpt>
-      <trkpt lat="55.397827" lon="-4.766931">
-        <ele>62.3</ele>
-      </trkpt>
-      <trkpt lat="55.398111" lon="-4.767035">
-        <ele>59.9</ele>
-      </trkpt>
-      <trkpt lat="55.398285" lon="-4.766966">
-        <ele>59.2</ele>
-      </trkpt>
-      <trkpt lat="55.398506" lon="-4.766882">
-        <ele>57.4</ele>
-      </trkpt>
-      <trkpt lat="55.398703" lon="-4.766778">
-        <ele>55.7</ele>
-      </trkpt>
-      <trkpt lat="55.398956" lon="-4.766743">
-        <ele>52.7</ele>
-      </trkpt>
-      <trkpt lat="55.399166" lon="-4.766597">
-        <ele>52.0</ele>
-      </trkpt>
-      <trkpt lat="55.399355" lon="-4.766472">
-        <ele>50.6</ele>
-      </trkpt>
-      <trkpt lat="55.399564" lon="-4.7665">
-        <ele>47.5</ele>
-      </trkpt>
-      <trkpt lat="55.39977" lon="-4.766521">
-        <ele>43.0</ele>
-      </trkpt>
-      <trkpt lat="55.399928" lon="-4.766368">
-        <ele>39.7</ele>
-      </trkpt>
-      <trkpt lat="55.400038" lon="-4.766138">
-        <ele>38.3</ele>
-      </trkpt>
-      <trkpt lat="55.400157" lon="-4.766089">
-        <ele>31.9</ele>
-      </trkpt>
-      <trkpt lat="55.400362" lon="-4.76586">
-        <ele>26.9</ele>
-      </trkpt>
-      <trkpt lat="55.400453" lon="-4.765818">
-        <ele>25.4</ele>
-      </trkpt>
-      <trkpt lat="55.40067" lon="-4.765888">
-        <ele>22.8</ele>
-      </trkpt>
-      <trkpt lat="55.400813" lon="-4.765888">
-        <ele>21.4</ele>
-      </trkpt>
-      <trkpt lat="55.401085" lon="-4.765878">
-        <ele>20.4</ele>
-      </trkpt>
-      <trkpt lat="55.401286" lon="-4.765763">
-        <ele>19.9</ele>
-      </trkpt>
-      <trkpt lat="55.401333" lon="-4.765667">
-        <ele>19.8</ele>
-      </trkpt>
-      <trkpt lat="55.401499" lon="-4.765164">
-        <ele>21.5</ele>
-      </trkpt>
-      <trkpt lat="55.401602" lon="-4.764973">
-        <ele>21.3</ele>
-      </trkpt>
-      <trkpt lat="55.401719" lon="-4.764632">
-        <ele>22.8</ele>
-      </trkpt>
-      <trkpt lat="55.401825" lon="-4.764388">
-        <ele>23.8</ele>
-      </trkpt>
-      <trkpt lat="55.402013" lon="-4.764182">
-        <ele>24.9</ele>
-      </trkpt>
-      <trkpt lat="55.402166" lon="-4.764075">
-        <ele>25.1</ele>
-        <name>South Ayrshire, Scotland</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
-          </oa:Extension>
-        </extensions>
-      </trkpt>
-      <trkpt lat="55.402293" lon="-4.763986">
-        <ele>25.3</ele>
-      </trkpt>
-      <trkpt lat="55.402535" lon="-4.763885">
-        <ele>24.8</ele>
-      </trkpt>
-      <trkpt lat="55.402717" lon="-4.763871">
-        <ele>25.0</ele>
-      </trkpt>
-      <trkpt lat="55.402861" lon="-4.763967">
-        <ele>24.4</ele>
-      </trkpt>
-      <trkpt lat="55.402932" lon="-4.764005">
-        <ele>24.4</ele>
-      </trkpt>
-      <trkpt lat="55.403098" lon="-4.763732">
-        <ele>24.6</ele>
-      </trkpt>
-      <trkpt lat="55.403264" lon="-4.763459">
-        <ele>24.6</ele>
-      </trkpt>
-      <trkpt lat="55.403549" lon="-4.763051">
-        <ele>23.8</ele>
-      </trkpt>
-      <trkpt lat="55.403593" lon="-4.762967">
-        <ele>23.6</ele>
-      </trkpt>
-      <trkpt lat="55.403621" lon="-4.762841">
-        <ele>23.5</ele>
-      </trkpt>
-      <trkpt lat="55.40363" lon="-4.762707">
-        <ele>23.8</ele>
-      </trkpt>
-      <trkpt lat="55.403625" lon="-4.762627">
-        <ele>24.1</ele>
-      </trkpt>
-      <trkpt lat="55.403616" lon="-4.76249">
-        <ele>24.5</ele>
-      </trkpt>
-      <trkpt lat="55.403616" lon="-4.762348">
-        <ele>25.0</ele>
-      </trkpt>
-      <trkpt lat="55.403636" lon="-4.762219">
-        <ele>25.4</ele>
-      </trkpt>
-      <trkpt lat="55.403698" lon="-4.762069">
-        <ele>25.5</ele>
-      </trkpt>
-      <trkpt lat="55.40378" lon="-4.761968">
-        <ele>25.4</ele>
-      </trkpt>
-      <trkpt lat="55.403832" lon="-4.762125">
-        <ele>24.4</ele>
-      </trkpt>
-      <trkpt lat="55.403882" lon="-4.762206">
-        <ele>23.4</ele>
-      </trkpt>
-      <trkpt lat="55.403937" lon="-4.762257">
-        <ele>22.4</ele>
-      </trkpt>
-      <trkpt lat="55.404046" lon="-4.762286">
-        <ele>21.5</ele>
-      </trkpt>
-      <trkpt lat="55.404169" lon="-4.762271">
-        <ele>20.8</ele>
-      </trkpt>
-      <trkpt lat="55.40425" lon="-4.762227">
-        <ele>20.5</ele>
-      </trkpt>
-      <trkpt lat="55.404329" lon="-4.762134">
-        <ele>20.4</ele>
-      </trkpt>
-      <trkpt lat="55.404453" lon="-4.761954">
-        <ele>20.2</ele>
-      </trkpt>
-      <trkpt lat="55.404548" lon="-4.761844">
-        <ele>19.7</ele>
-      </trkpt>
-      <trkpt lat="55.404648" lon="-4.761758">
-        <ele>19.1</ele>
-      </trkpt>
-      <trkpt lat="55.404774" lon="-4.761664">
-        <ele>18.2</ele>
-      </trkpt>
-      <trkpt lat="55.404817" lon="-4.76163">
-        <ele>18.1</ele>
-      </trkpt>
-      <trkpt lat="55.404848" lon="-4.761586">
-        <ele>17.9</ele>
-      </trkpt>
-      <trkpt lat="55.404873" lon="-4.76154">
-        <ele>17.6</ele>
-      </trkpt>
-      <trkpt lat="55.404888" lon="-4.761491">
-        <ele>17.5</ele>
-      </trkpt>
-      <trkpt lat="55.4049" lon="-4.761473">
-        <ele>17.4</ele>
-      </trkpt>
-      <trkpt lat="55.40492" lon="-4.761459">
-        <ele>17.4</ele>
-      </trkpt>
-      <trkpt lat="55.404946" lon="-4.761471">
-        <ele>17.2</ele>
-      </trkpt>
-      <trkpt lat="55.404975" lon="-4.761479">
-        <ele>17.1</ele>
-      </trkpt>
-      <trkpt lat="55.405007" lon="-4.761475">
-        <ele>17.0</ele>
-      </trkpt>
-      <trkpt lat="55.405032" lon="-4.761461">
-        <ele>17.0</ele>
-      </trkpt>
-      <trkpt lat="55.405059" lon="-4.761444">
-        <ele>17.2</ele>
-      </trkpt>
-      <trkpt lat="55.405101" lon="-4.761422">
-        <ele>17.3</ele>
-      </trkpt>
-      <trkpt lat="55.405147" lon="-4.761401">
-        <ele>16.4</ele>
-      </trkpt>
-      <trkpt lat="55.405206" lon="-4.761342">
-        <ele>15.0</ele>
-      </trkpt>
-      <trkpt lat="55.405233" lon="-4.761178">
-        <ele>16.6</ele>
-      </trkpt>
-      <trkpt lat="55.405309" lon="-4.760789">
-        <ele>13.5</ele>
-      </trkpt>
-      <trkpt lat="55.405276" lon="-4.760764">
-        <ele>14.3</ele>
-      </trkpt>
-      <trkpt lat="55.405289" lon="-4.760681">
-        <ele>12.3</ele>
-      </trkpt>
-      <trkpt lat="55.405296" lon="-4.760658">
-        <ele>12.2</ele>
-      </trkpt>
-      <trkpt lat="55.405324" lon="-4.760624">
-        <ele>12.4</ele>
-      </trkpt>
-      <trkpt lat="55.405344" lon="-4.760571">
-        <ele>12.9</ele>
-      </trkpt>
-      <trkpt lat="55.405385" lon="-4.760504">
-        <ele>13.0</ele>
-      </trkpt>
-      <trkpt lat="55.405393" lon="-4.760468">
-        <ele>13.2</ele>
-      </trkpt>
-      <trkpt lat="55.40544" lon="-4.760199">
-        <ele>12.5</ele>
-      </trkpt>
-      <trkpt lat="55.405503" lon="-4.759932">
-        <ele>11.4</ele>
-      </trkpt>
-      <trkpt lat="55.405603" lon="-4.759691">
-        <ele>11.1</ele>
-      </trkpt>
-      <trkpt lat="55.405704" lon="-4.759502">
-        <ele>11.0</ele>
-      </trkpt>
-      <trkpt lat="55.405896" lon="-4.759415">
-        <ele>8.6</ele>
-      </trkpt>
-      <trkpt lat="55.406054" lon="-4.759298">
-        <ele>7.5</ele>
-      </trkpt>
-      <trkpt lat="55.406197" lon="-4.75914">
-        <ele>7.4</ele>
-      </trkpt>
-      <trkpt lat="55.406232" lon="-4.759033">
-        <ele>7.4</ele>
-      </trkpt>
-      <trkpt lat="55.406284" lon="-4.759116">
-        <ele>7.1</ele>
-      </trkpt>
-      <trkpt lat="55.406406" lon="-4.759581">
-        <ele>5.8</ele>
-      </trkpt>
-      <trkpt lat="55.406445" lon="-4.759564">
-        <ele>5.7</ele>
-      </trkpt>
-      <trkpt lat="55.406523" lon="-4.759497">
-        <ele>5.3</ele>
-        <name>Dunure, South Ayrshire</name>
-        <extensions>
-          <oa:Extension>
-            <oa:mapZoom>17.2</oa:mapZoom>
+            <oa:mapZoom>16.2</oa:mapZoom>
           </oa:Extension>
         </extensions>
       </trkpt>

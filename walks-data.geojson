@@ -11,7 +11,7 @@
         ]
       },
       "properties": {
-        "name": "Drumclog",
+        "name": "1. Drumclog",
         "description": "Walk from Loudoun Hill car park to Drumclog, returning to Loudoun Hill",
         "walkNumber": 1,
         "year": "2027",
@@ -37,7 +37,7 @@
         ]
       },
       "properties": {
-        "name": "Sorn to Wellwood",
+        "name": "2. Sorn to Wellwood",
         "description": "River Ayr walk from Sorn to Wellwood",
         "walkNumber": 2,
         "year": "2027",
@@ -63,7 +63,7 @@
         ]
       },
       "properties": {
-        "name": "Maidens to Dunure",
+        "name": "3. Maidens to Dunure",
         "description": "Walk from Maidens to Dunure",
         "walkNumber": 3,
         "year": "2027",
@@ -89,7 +89,7 @@
         ]
       },
       "properties": {
-        "name": "River Irvine fro Kilmarnock",
+        "name": "4. River Irvine from Kilmarnock",
         "description": "Walk along River Irvine through Crookedholm and Hurlford",
         "walkNumber": 4,
         "year": "2027",
@@ -115,7 +115,7 @@
         ]
       },
       "properties": {
-        "name": "Walk around Dunlop",
+        "name": "5. Walk around Dunlop",
         "description": "Walk in Dunlop, Commoncraig Wood and Minnie Gemmells walk",
         "walkNumber": 5,
         "year": "2027",
